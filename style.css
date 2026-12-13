@@ -1389,3 +1389,76 @@ button {
     flex: 0 0 88%;
   }
 }
+
+/* Ring of Sound Showcase inside Spec Modal (projects.html parity) */
+.ring-showcase-grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.ring-film-col { display: flex; flex-direction: column; gap: 12px; }
+.ring-video-frame {
+  width: 100%; aspect-ratio: 9 / 16; background: #050506;
+  border: none; overflow: hidden;
+}
+.ring-video-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ring-film-meta {
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  padding-top: 6px; border-top: none;
+  font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);
+  text-transform: uppercase;
+}
+.ring-process-col { display: flex; flex-direction: column; gap: 14px; }
+.ring-process-intro { margin: 0; font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+.ring-process-list { display: flex; flex-direction: column; border-top: none; }
+.ring-step {
+  display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 12px 16px;
+  padding: 12px 10px; border: none;
+  background: none;
+  text-align: left; cursor: pointer; color: var(--text-primary);
+}
+.ring-step.is-active, .ring-step:hover { background: var(--bg-elevated); }
+.ring-step-thumb { width: 78px; aspect-ratio: 9 / 16; border: none; overflow: hidden; }
+.ring-step-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ring-step-head { display: flex; justify-content: space-between; gap: 8px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+.ring-step-num { font-weight: 600; color: var(--text-primary); }
+.ring-step-title { margin: 4px 0; font-size: 14px; text-transform: uppercase; font-weight: 600; }
+.ring-step-desc { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.48; }
+.ring-step-specs { display: block; margin-top: 6px; font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
+@media (max-width: 820px) {
+  .ring-showcase-grid { grid-template-columns: 1fr; }
+  .ring-film-col { max-width: 340px; width: 100%; margin-inline: auto; }
+}
+
+.ring-gallery-section { margin-top: 28px; padding-top: 20px; border: none; }
+.ring-gallery-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 18px; margin-bottom: 14px; border: none; }
+.ring-gallery-kicker { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-primary); }
+.ring-gallery-note { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+.ring-gallery-feature { margin-bottom: 18px; border: none; background: var(--bg-elevated); padding: 8px 0 12px; }
+.ring-gallery-feature[hidden] { display: none; }
+.ring-gallery-feature-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 8px; border: none; }
+.ring-gallery-feature-caption { font-family: var(--font-mono); font-size: 11px; color: var(--text-primary); letter-spacing: 0.04em; }
+.ring-gallery-feature-close { appearance: none; border: none; background: transparent; color: var(--text-muted); font-size: 20px; line-height: 1; padding: 2px 6px; cursor: pointer; }
+.ring-gallery-feature-close:hover { color: var(--text-primary); }
+.ring-gallery-feature img { width: 100%; max-height: 460px; object-fit: contain; display: block; margin-inline: auto; border: none; }
+.ring-gallery-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 12px; border: none; }
+.ring-gallery-item { appearance: none; border: none; background: transparent; padding: 0; margin: 0; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 6px; color: var(--text-muted); }
+.ring-gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border: none; transition: transform 0.25s ease, opacity 0.2s ease; }
+.ring-gallery-item:hover img, .ring-gallery-item.is-selected img { transform: scale(1.025); opacity: 0.92; }
+.ring-gallery-cap { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); }
+.ring-gallery-item.is-selected .ring-gallery-cap, .ring-gallery-item:hover .ring-gallery-cap { color: var(--text-primary); }
+@media (max-width: 780px) {
+  .ring-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.lp-showcase-section { margin-top: 0; padding-top: 4px; }
+.lp-gallery-head { margin-top: 28px; }
+.lp-videos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; border: none; }
+.lp-video-card { display: flex; flex-direction: column; gap: 6px; border: none; background: transparent; }
+.lp-video-card video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #000; border: none; }
+.ring-gallery-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 780px) {
+  .lp-videos-grid, .ring-gallery-grid--four { grid-template-columns: 1fr; }
+}
+.trades-embed-wrap { width: 100%; max-width: 880px; margin-inline: auto; aspect-ratio: 16 / 9; overflow: hidden; border: none; background: #000; }
+.trades-embed-wrap iframe { width: 100%; height: 100%; border: none; display: block; }

@@ -66,14 +66,24 @@ const PROJECT_SPECS = {
     stack: ['3D Scanning', 'Digital Twin', 'Circular Design', 'Grasshopper', 'Computational Assets']
   },
   liminal: {
-    eyebrow: '07 // EXHIBITIONS & GIS FABRICATION',
-    title: 'Liminal Phantoms & Trades of Cultural Capital',
-    meta: 'TRIENNALE DI MILANO 2025  |  VENICE & FAVARA BIENNALE  |  LAB.PRO.FAB',
-    thesis: 'Multi-scalar GIS mesh modeling, rationalization algorithms, and hybrid 3D printing / CNC sculpting exhibited internationally.',
-    problem: 'Translating territorial GIS datasets and cultural narratives into tactile, high-resolution physical architectural artifacts.',
-    system: 'Combined multi-scalar GIS mesh reconstruction, algorithmic rationalization, and hybrid CNC / additive fabrication workflows.',
-    output: 'Exhibited at La Triennale di Milano (2025), Venice Biennale of Architecture (2021), and FAVARA Biennale (2021).',
-    stack: ['GIS Mesh Modeling', 'Rationalization', 'CNC Sculpting', '3D Printing', 'Exhibition']
+    eyebrow: '07 // TRANSBORDER PAVILION & ECOLOGIES OF AFTERMATH',
+    title: 'Liminal Phantoms — North Pole (The Rebirth of a Landscape)',
+    meta: '24TH TRIENNALE DI MILANO · INEQUALITIES (MAY 13 – NOV 9, 2025)  |  TRANSBORDER PAVILION / LABORATORY OF INTERSECTIONAL ECOLOGIES',
+    thesis: 'Installed inside the 24th Triennale di Milano ("North Pole — Liminal Phantoms: The rebirth of a landscape"): after the severe territorial violence of clearcutting, intricate pioneer species cooperate in chains of interrelations over scars where stones become islands of survival—sensorially performing ecologies of aftermath across meta-temporalities beyond anthropocentric perspectives and geopolitics.',
+    problem: 'Manmade clearcuts inflict abrupt ecological extermination across polar landscapes, while conventional representation separates borders and statistics from the non-anthropocentric temporalities through which injured ecosystems regenerate.',
+    system: 'Paired 3D-scanned rock and pioneer flora specimens with computational colonization and moisture-succession simulations, dual-projector wireframes, suspended 4-channel spatial audio, and mixed-reality XR avatars inside an ongoing negotiation of spatial boundaries.',
+    output: 'International Transborder Pavilion exhibition designed by Alejandro Haiek Coll / Laboratory of Intersectional Ecologies (Umeå University School of Architecture), supported by Arctic Research Center, UmArts Research Center & Circolo Scandinavo, with Tomás Mena on the research team.',
+    stack: ['Pioneer Succession', 'Islands of Survival', '3D Scanning', 'Behavioral Growth', 'Mixed Reality XR', 'Triennale Milano']
+  },
+  trades: {
+    eyebrow: '07B // BIENNALE EXHIBITIONS & GIS FABRICATION',
+    title: 'Trades of Cultural Capital',
+    meta: 'CARACAS PAVILION // FAVARA & VENICE BIENNALE 2021  |  LAB.PRO.FAB',
+    thesis: 'Multi-scalar spatial narrative by Alejandro Haiek in collaboration with Luis Pimentel and Xenia Adjoubei (Computational Design: Tomás Mena)—linking Favara Countless Cities Biennial and the Venice Biennale Off-Site Pavilion.',
+    problem: 'Translating territorial GIS datasets, Tiuna el Fuerte grassroots urbanism, and cultural narratives into tactile architectural exhibition artifacts.',
+    system: 'Combined multi-scalar GIS mesh reconstruction, algorithmic surface rationalization, CNC milling, and audio-visual exhibition storytelling.',
+    output: 'Exhibited at the Favara Countless Cities Biennial and Venice Biennale of Architecture Off-Site Pavilion (2021).',
+    stack: ['GIS Mesh Modeling', 'Rationalization', 'CNC Sculpting', 'Computational Design', 'Lab.Pro.Fab']
   },
   vilnius: {
     eyebrow: '08 // FORM-FINDING & FEA SCULPTING',
@@ -96,14 +106,14 @@ const PROJECT_SPECS = {
     stack: ['Generative AI', 'Multi-Agent Systems', 'Research', 'Computational Pedagogy']
   },
   sonic_object: {
-    eyebrow: 'THE ALT+ // SOUND & WEARABLE PRODUCT',
-    title: 'Sonic Wearable Object',
-    meta: 'THE ALT PLUS  |  PRODUCT DESIGN & SOUND RESEARCH  |  EXPERIENTIAL OBJECT',
-    thesis: 'An experiential ring and sound product translating tactile gesture, wearable geometry, and acoustic resonance into an intimate physical-digital object.',
-    problem: 'Everyday wearable tech prioritizes screens and notifications over tactile craft, sonic presence, and poetic spatial interaction.',
-    system: 'Combines computational ring geometry, acoustic/sound design research, and material prototyping into a wearable sonic artifact.',
-    output: 'Flagship product-research piece for The Alt Plus bridging industrial craft, sound art, and experiential design.',
-    stack: ['Sound Design', 'Product Design', 'Computational Geometry', 'Wearable Craft', 'Interaction']
+    eyebrow: 'THE ALT+ // ART + COMPUTATION',
+    title: 'Ring of Sound — Berlin 01',
+    meta: 'THE ALT PLUS  |  WEARABLE SONIC MEMORY  |  CONCEPT OBJECT',
+    thesis: 'A wearable memory vessel that turns fleeting urban soundscapes into permanent form—allowing the acoustic atmosphere of a place and moment to stay physically with you, free of screens or notifications.',
+    problem: 'Moments tied to a place quickly fade, while everyday wearables reduce spatial presence to glowing displays and alerts instead of quiet tactile memory.',
+    system: 'Treats lived sound as sculptural weight: ambient acoustic signatures experienced on site accumulate as tension and contour, anchoring a personal memory onto the hand.',
+    output: 'An intimate wearable keepsake paired with its spatial soundscape—carrying the resonance and memory of a place long after the moment has passed.',
+    stack: ['Sonic Memory', 'Wearable Concept', 'Acoustic Presence', 'Tactile Keepsake', 'Art + Computation']
   },
   teaching: {
     eyebrow: 'THE ALT+ // INTERNATIONAL PEDAGOGY',
@@ -140,6 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initParametricCanvas();
   initEchoCanvas();
   initSectionDropdownLinks();
+  initRingShowcase();
 });
 
 /* 1. ON/OFF Mode Toggle (Dark Computational ↔ Swiss High-Contrast Blueprint) */
@@ -442,6 +453,162 @@ function renderStoryboard(container, activeIdx = 0) {
   });
 }
 
+function renderRingShowcase(container) {
+  container.innerHTML = `
+    <div class="ring-showcase-grid">
+      <div class="ring-film-col">
+        <div class="ring-video-frame">
+          <video id="ringProcessVideo" controls playsinline preload="metadata"
+            poster="assets/ring-of-sound/poster.jpg">
+            <source src="assets/ring-of-sound/berlin-01-ring-of-sound.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="ring-film-meta">
+          <span><b>BERLIN 01</b> · 00:41:21</span>
+          <span>9:16 FILM</span>
+        </div>
+        <div class="ring-film-actions">
+          <a href="ring-visualizer.html" class="archive-link">Launch 3D Visualizer ↗</a>
+        </div>
+      </div>
+
+      <div class="ring-process-col">
+        <p class="ring-process-intro">
+          How an ephemeral moment becomes a wearable memory—select any chapter to jump directly to that part of the film.
+        </p>
+        <div class="ring-process-list" role="list">
+          <button type="button" class="ring-step is-active" data-ring-seek="0" role="listitem">
+            <div class="ring-step-thumb">
+              <img src="assets/ring-of-sound/step-01-capture.jpg" alt="Alexanderplatz acoustic listening portal">
+            </div>
+            <div class="ring-step-copy">
+              <div class="ring-step-head">
+                <span class="ring-step-num">[01] PRESENCE &amp; LISTENING</span>
+                <span class="ring-step-tc">00:00 — 00:15</span>
+              </div>
+              <h3 class="ring-step-title">Listening to a Place</h3>
+              <p class="ring-step-desc">
+                Everyday sonic atmospheres across Berlin—footsteps, street hum, distant trains—serve as the living raw material of the memory rather than visual documentation.
+              </p>
+              <span class="ring-step-specs">Atmosphere · Spatial Listening · Acoustic Signature</span>
+            </div>
+          </button>
+
+          <button type="button" class="ring-step" data-ring-seek="15.52" role="listitem">
+            <div class="ring-step-thumb">
+              <img src="assets/ring-of-sound/step-02-studio.jpg" alt="Curated acoustic memory profile interface">
+            </div>
+            <div class="ring-step-copy">
+              <div class="ring-step-head">
+                <span class="ring-step-num">[02] INTIMATE SIGNAL</span>
+                <span class="ring-step-tc">00:15 — 00:20</span>
+              </div>
+              <h3 class="ring-step-title">Curating the Memory</h3>
+              <p class="ring-step-desc">
+                Multiple moments are gathered into a single acoustic signature, translating personal time spent in the city into one shared geometric intention.
+              </p>
+              <span class="ring-step-specs">Personal Archive · Tactile Intention · Memory Seed</span>
+            </div>
+          </button>
+
+          <button type="button" class="ring-step" data-ring-seek="20.52" role="listitem">
+            <div class="ring-step-thumb">
+              <img src="assets/ring-of-sound/step-03-morph.jpg" alt="Sound waves transforming into circular form">
+            </div>
+            <div class="ring-step-copy">
+              <div class="ring-step-head">
+                <span class="ring-step-num">[03] ACOUSTIC FORM</span>
+                <span class="ring-step-tc">00:20 — 00:31</span>
+              </div>
+              <h3 class="ring-step-title">Giving Sound Permanence</h3>
+              <p class="ring-step-desc">
+                Invisible acoustic vibrations unfold into continuous spatial contours—allowing ephemeral time and sound to solidify into a form you can hold.
+              </p>
+              <span class="ring-step-specs">Vibration → Form · Sensory Translation</span>
+            </div>
+          </button>
+
+          <button type="button" class="ring-step" data-ring-seek="31.91" role="listitem">
+            <div class="ring-step-thumb">
+              <img src="assets/ring-of-sound/step-04-silver.jpg" alt="Wearable memory object returned to urban life">
+            </div>
+            <div class="ring-step-copy">
+              <div class="ring-step-head">
+                <span class="ring-step-num">[04] CARRIED EXPERIENCE</span>
+                <span class="ring-step-tc">00:31 — 00:41</span>
+              </div>
+              <h3 class="ring-step-title">The Experience Stays With You</h3>
+              <p class="ring-step-desc">
+                Worn back inside the city that shaped it, the object acts as a silent emotional anchor—carrying the sensory echo of that place into everyday life.
+              </p>
+              <span class="ring-step-specs">Emotional Anchor · Carried Memory · No Screens</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ring-gallery-section" id="ringGallerySection">
+      <div class="ring-gallery-head">
+        <span class="ring-gallery-kicker">PROCESS &amp; PHYSICAL PROTOTYPES</span>
+        <span class="ring-gallery-note">Signal architecture, computational solvers, SLA resin &amp; titanium 3D prints, and QR-linked audio retrieval — click any frame to enlarge</span>
+      </div>
+
+      <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
+        <div class="ring-gallery-feature-bar">
+          <span class="ring-gallery-feature-caption" id="ringGalleryFeatureCaption"></span>
+          <button type="button" class="ring-gallery-feature-close" id="ringGalleryFeatureClose" aria-label="Close enlarged view">×</button>
+        </div>
+        <img id="ringGalleryFeatureImg" src="" alt="">
+      </div>
+
+      <div class="ring-gallery-grid">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-01-method.jpg" data-ring-cap="01 // METHOD ARCHITECTURE — Architectural ink-and-wash workflow: City Skyline Sound → Parametric Solver → Perforated Titanium Ring">
+          <img src="assets/ring-of-sound/process-01-method.jpg" alt="Simplified hand-drawn architectural ink-and-wash diagram from city skyline and acoustic waves through Grasshopper planes and crimson mesh to titanium ring" loading="lazy">
+          <span class="ring-gallery-cap">01 / Method Illustration</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-02-gh-wireframe.jpg" data-ring-cap="02 // GRASSHOPPER SOLVER &amp; MESH — Wave graph mappers (Frec01–Frec10) and node definition generating the triangulated ring mesh">
+          <img src="assets/ring-of-sound/process-02-gh-wireframe.jpg" alt="Grasshopper parametric node definition paired with triangulated red wireframe ring mesh" loading="lazy">
+          <span class="ring-gallery-cap">02 / Grasshopper Mesh Solver</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-03-morphology.jpg" data-ring-cap="03 // 10-STAGE RING MORPHOLOGY — Harmonic frequency curves (Frec01–Frec10) driving progressive porous ring variations">
+          <img src="assets/ring-of-sound/process-03-morphology.jpg" alt="Ten Grasshopper frequency graph mappers above ten progressive parametric 3D ring morphology studies" loading="lazy">
+          <span class="ring-gallery-cap">03 / Parametric Morphology</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-01-resin-hand.jpg" data-ring-cap="04 // TRANSLUCENT RESIN TEST — Early SLA 3D-printed 3-strand study checked for silhouette, bridge thickness & ergonomic wear">
+          <img src="assets/ring-of-sound/proto-01-resin-hand.jpg" alt="Translucent 3D-printed SLA resin ring prototype held between fingers" loading="lazy">
+          <span class="ring-gallery-cap">04 / Translucent SLA Study</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-02-resin-study-a.jpg" data-ring-cap="05 // APERTURE ITERATION A — Perforated crown geometry testing high-frequency void formation in clear resin">
+          <img src="assets/ring-of-sound/proto-02-resin-study-a.jpg" alt="Macro photo of translucent SLA resin crown prototype with organic acoustic apertures" loading="lazy">
+          <span class="ring-gallery-cap">05 / Aperture Study A</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-03-resin-study-b.jpg" data-ring-cap="06 // STRAND ITERATION B — Three-track waveform ribs fused into a continuous wearable band">
+          <img src="assets/ring-of-sound/proto-03-resin-study-b.jpg" alt="Macro photo of 3-band undulating SLA resin ring iteration" loading="lazy">
+          <span class="ring-gallery-cap">06 / Three-Band Study B</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-04-build-plate.jpg" data-ring-cap="07 // SLA RESIN PRINT ARRAY — Multi-seed SLA print batch pulled straight from the 3D printer build plate">
+          <img src="assets/ring-of-sound/proto-04-build-plate.jpg" alt="Multiple black SLA 3D-printed rings attached to printer build plate" loading="lazy">
+          <span class="ring-gallery-cap">07 / SLA Build Plate Array</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-05-cast-metal.jpg" data-ring-cap="08 // TITANIUM METAL 3D PRINT — Finished titanium 3D-printed prototype validating surface texture, wall gauge & structural voids">
+          <img src="assets/ring-of-sound/proto-05-cast-metal.jpg" alt="Finished 3D-printed titanium metal ring prototype macro" loading="lazy">
+          <span class="ring-gallery-cap">08 / Titanium 3D Print</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-06-qr-scan.jpg" data-ring-cap="09 // QR CODE TRAY SCAN — Reading the engraved QR card paired with each physical ring using a smartphone camera to recall its sound link">
+          <img src="assets/ring-of-sound/proto-06-qr-scan.jpg" alt="Smartphone camera scanning engraved QR card inside grey ring prototype tray" loading="lazy">
+          <span class="ring-gallery-cap">09 / QR Code Scan</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-07-qr-playback.jpg" data-ring-cap="10 // WORN RING & AUDIO PLAYBACK — Scanned QR code launches the ring's paired sound/song player directly on the phone while wearing the titanium ring">
+          <img src="assets/ring-of-sound/proto-07-qr-playback.jpg" alt="Wearing the 3D-printed titanium ring while opening and playing the paired track from the scanned QR code" loading="lazy">
+          <span class="ring-gallery-cap">10 / Linked Audio Playback</span>
+        </button>
+      </div>
+    </div>
+  `;
+  initRingShowcase();
+}
+
 function initProjectModal() {
   const modal = document.getElementById('specModal');
   const backdrop = document.getElementById('modalBackdrop');
@@ -464,7 +631,16 @@ function initProjectModal() {
     stackWrap.innerHTML = data.stack.map(t => `<span class="tag-chip">${t}</span>`).join('');
 
     if (sbWrap) {
-      if (key === 'sonic_object' || key === 'tokyo_workshop') {
+      if (key === 'sonic_object') {
+        sbWrap.hidden = false;
+        renderRingShowcase(sbWrap);
+      } else if (key === 'liminal') {
+        sbWrap.hidden = false;
+        renderLiminalShowcase(sbWrap);
+      } else if (key === 'trades') {
+        sbWrap.hidden = false;
+        renderTradesShowcase(sbWrap);
+      } else if (key === 'tokyo_workshop') {
         sbWrap.hidden = false;
         renderStoryboard(sbWrap, 0);
       } else {
@@ -478,6 +654,16 @@ function initProjectModal() {
   };
 
   const closeModal = () => {
+    const vid = document.getElementById('ringProcessVideo');
+    if (vid && typeof vid.pause === 'function') vid.pause();
+    if (sbWrap) {
+      sbWrap.querySelectorAll('video').forEach(v => {
+        if (typeof v.pause === 'function') v.pause();
+      });
+      sbWrap.querySelectorAll('iframe').forEach(f => {
+        f.setAttribute('src', '');
+      });
+    }
     modal.classList.remove('open');
     backdrop.classList.remove('open');
   };
@@ -881,4 +1067,189 @@ function initAdaptiveHero() {
 
   syncMainOpenState();
   syncHeaderBrand();
+}
+
+/* 13. Gallery Lightbox Helper & Project Showcases */
+function initGalleryViewer() {
+  const galleryItems = Array.from(document.querySelectorAll('[data-ring-img]'));
+  const featureWrap = document.getElementById('ringGalleryFeature');
+  const featureImg = document.getElementById('ringGalleryFeatureImg');
+  const featureCap = document.getElementById('ringGalleryFeatureCaption');
+  const featureClose = document.getElementById('ringGalleryFeatureClose');
+
+  if (!featureWrap || !featureImg || !featureCap || !galleryItems.length) return;
+
+  const closeFeature = () => {
+    featureWrap.hidden = true;
+    featureImg.removeAttribute('src');
+    galleryItems.forEach(item => item.classList.remove('is-selected'));
+  };
+
+  galleryItems.forEach(item => {
+    item.addEventListener('click', () => {
+      const src = item.getAttribute('data-ring-img');
+      const cap = item.getAttribute('data-ring-cap') || '';
+      const wasSelected = item.classList.contains('is-selected') && !featureWrap.hidden;
+      if (wasSelected) {
+        closeFeature();
+        return;
+      }
+      galleryItems.forEach(i => i.classList.toggle('is-selected', i === item));
+      featureImg.src = src;
+      featureImg.alt = cap;
+      featureCap.textContent = cap;
+      featureWrap.hidden = false;
+      featureWrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+
+  if (featureClose) featureClose.addEventListener('click', closeFeature);
+}
+
+function renderTradesShowcase(container) {
+  container.innerHTML = `
+    <div class="ring-gallery-section lp-showcase-section">
+      <div class="ring-gallery-head">
+        <span class="ring-gallery-kicker">EXHIBITION FILM — FAVARA &amp; VENICE BIENNALE 2021</span>
+        <span class="ring-gallery-note">Caracas Pavilion spatial narrative — Audio-visual: Alvaro Leon · Computational Design: Tomás Mena</span>
+      </div>
+      <div class="trades-embed-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/eYFBifVDTRo?rel=0"
+          title="Trades of Cultural Capital — Favara Countless Cities &amp; Venice Biennale 2021"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <div class="ring-film-actions">
+        <a href="https://labprofab.org/tradesofculture/" target="_blank" rel="noopener noreferrer" class="archive-link">Explore Lab.Pro.Fab Documentation ↗</a>
+      </div>
+    </div>
+  `;
+}
+
+function renderLiminalShowcase(container) {
+  container.innerHTML = `
+    <div class="ring-gallery-section lp-showcase-section">
+      <div class="ring-gallery-head">
+        <span class="ring-gallery-kicker">COMPUTATIONAL GROWTH SIMULATIONS</span>
+        <span class="ring-gallery-note">Algorithmic pioneer-species colonization on stone ("islands of survival") — <a href="https://triennale.org/en/events/north-pole" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official Triennale Milano Page ↗</a></span>
+      </div>
+      <div class="lp-videos-grid">
+        <div class="lp-video-card">
+          <video controls playsinline loop muted preload="metadata" poster="assets/liminal-phantoms/lp-growth-poster.jpg">
+            <source src="assets/liminal-phantoms/liminal-growth.mp4" type="video/mp4">
+          </video>
+          <span class="ring-gallery-cap">01 / Tendril Regeneration Loop — 00:09 @ 30 fps</span>
+        </div>
+        <div class="lp-video-card">
+          <video controls playsinline loop muted preload="metadata" poster="assets/liminal-phantoms/lp-sprouts-poster.jpg">
+            <source src="assets/liminal-phantoms/liminal-sprouts.mp4" type="video/mp4">
+          </video>
+          <span class="ring-gallery-cap">02 / Multi-Seed Sprout Field — 00:08 @ 30 fps</span>
+        </div>
+      </div>
+
+      <div class="ring-gallery-head lp-gallery-head">
+        <span class="ring-gallery-kicker">EXHIBITION ARCHIVE &amp; DOCUMENTATION</span>
+        <span class="ring-gallery-note">Installation drawings, 3D-scanned digital avatars, organism-on-stone colonization studies &amp; Triennale XR views — click any frame to enlarge</span>
+      </div>
+
+      <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
+        <div class="ring-gallery-feature-bar">
+          <span class="ring-gallery-feature-caption" id="ringGalleryFeatureCaption"></span>
+          <button type="button" class="ring-gallery-feature-close" id="ringGalleryFeatureClose" aria-label="Close enlarged view">×</button>
+        </div>
+        <img id="ringGalleryFeatureImg" src="" alt="">
+      </div>
+
+      <div class="ring-gallery-grid ring-gallery-grid--four">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-01-drawing-a03.jpg" data-ring-cap="01 // EXHIBITION DRAWING A.03 — North Pole Transborder Pavilion spatial overhead rig, XR glasses, 4-speaker array & floor topography">
+          <img src="assets/liminal-phantoms/lp-01-drawing-a03.jpg" alt="Architectural axonometric and technical plan A.03 for Liminal Phantoms" loading="lazy">
+          <span class="ring-gallery-cap">01 / Drawing A.03</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-02-avatar-scan.jpg" data-ring-cap="02 // 3D-SCANNED DIGITAL AVATAR — Floating photogrammetry rock & lichen fragment (#thephantoms #digitalavatars)">
+          <img src="assets/liminal-phantoms/lp-02-avatar-scan.jpg" alt="Floating monochrome 3D-scanned rock and lichen fragment" loading="lazy">
+          <span class="ring-gallery-cap">02 / Digital Avatar Scan</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" data-ring-cap="03 // MONOLITH STUDY (MONO) — Wireframe spatial projection & gallery visitors wearing mixed-reality headsets">
+          <img src="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" alt="Monochrome gallery render of vegetated rock monolith and XR headset visitors" loading="lazy">
+          <span class="ring-gallery-cap">03 / Monolith Frame (B&amp;W)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" data-ring-cap="04 // EXHIBITION PAVILION — Vegetated rock monolith enclosed in luminous projection grid with gallery visitors">
+          <img src="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" alt="Color render of Triennale Milano exhibition monolith with flora and XR headset visitors" loading="lazy">
+          <span class="ring-gallery-cap">04 / Triennale XR Pavilion</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" data-ring-cap="05 // TRIENNALE CATALOGUE — 'Fantasmi Liminali — La Rinascita di un Paesaggio' publication spread & biological specimen preparation">
+          <img src="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" alt="Triennale Milano exhibition catalogue spread for Fantasmi Liminali" loading="lazy">
+          <span class="ring-gallery-cap">05 / Exhibition Catalogue</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-06-behavioral-avatar.jpg" data-ring-cap="06 // BEHAVIORAL BIO-SCULPTURE — 3D scan & simulated blue particle array exploring epigenetic territory & parametric life">
+          <img src="assets/liminal-phantoms/lp-06-behavioral-avatar.jpg" alt="3D-scanned mound specimen with simulated blue point cloud" loading="lazy">
+          <span class="ring-gallery-cap">06 / Behavioral Modeling</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-07-vr-visitor.jpg" data-ring-cap="07 // EMBODIED XR WALKTHROUGH — Visitor wearing XR headset following floor topography contour markings in Milano gallery">
+          <img src="assets/liminal-phantoms/lp-07-vr-visitor.jpg" alt="Monochrome photo of exhibition visitor wearing XR headset walking along floor contour lines" loading="lazy">
+          <span class="ring-gallery-cap">07 / XR Gallery Visitor</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-08-bio-texture.jpg" data-ring-cap="08 // ECOLOGICAL AVATAR MACRO — Dense lichen & moss 3D micro-topography exhibited at 24th Triennale Milano #inequalities">
+          <img src="assets/liminal-phantoms/lp-08-bio-texture.jpg" alt="Macro monochrome image of 3D-scanned lichen and moss ecological avatar" loading="lazy">
+          <span class="ring-gallery-cap">08 / Bio-Avatar Macro</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-09-unrolled-simulation.jpg" data-ring-cap="09 // UV STONE UNROLL & SUCCESSION STUDY — Isometric 3D mesh unwrapped into animated moss, lichen & fungal texture planes">
+          <img src="assets/liminal-phantoms/lp-09-unrolled-simulation.jpg" alt="Isometric stone monolith UV unrolling diagram and ecological succession sketch" loading="lazy">
+          <span class="ring-gallery-cap">09 / UV Unroll &amp; Sketch</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" data-ring-cap="10 // SIX-STAGE MONOLITH COLONIZATION — Progressive stone organism simulation from wireframe grid & moisture pathways to pioneer lichen & moss">
+          <img src="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" alt="Six progressive stages of bio-organism colonization simulated across the monolith stone" loading="lazy">
+          <span class="ring-gallery-cap">10 / Stone Colonization</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-11-ecology-succession.jpg" data-ring-cap="11 // MOISTURE & ROOT SUCCESSION TIMELINE — Timed hydration, pioneer flora trajectories & deep botanical root diagrams (0:10 to 1:20)">
+          <img src="assets/liminal-phantoms/lp-11-ecology-succession.jpg" alt="Timestamped ecological succession simulation over stone monolith with root diagrams" loading="lazy">
+          <span class="ring-gallery-cap">11 / Succession Timeline</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" data-ring-cap="12 // GRASSHOPPER GROWTH VECTORS — Procedural green branching tendrils and sprout tip nodes mapped over unrolled rock photogrammetry">
+          <img src="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" alt="Computational green branching organism network and red tip nodes over unrolled rock surface" loading="lazy">
+          <span class="ring-gallery-cap">12 / Growth Vector Map</span>
+        </button>
+      </div>
+    </div>
+  `;
+  initGalleryViewer();
+}
+
+function initRingShowcase() {
+  const video = document.getElementById('ringProcessVideo');
+  const steps = Array.from(document.querySelectorAll('[data-ring-seek]'));
+  if (!video || !steps.length) return;
+
+  const seekPoints = steps.map(el => ({
+    el,
+    sec: Number(el.getAttribute('data-ring-seek')) || 0
+  }));
+
+  const setActiveStep = activeEl => {
+    steps.forEach(s => s.classList.toggle('is-active', s === activeEl));
+  };
+
+  seekPoints.forEach(({ el, sec }) => {
+    el.addEventListener('click', () => {
+      setActiveStep(el);
+      video.currentTime = sec;
+      const p = video.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    });
+  });
+
+  video.addEventListener('timeupdate', () => {
+    const t = video.currentTime;
+    let current = seekPoints[0];
+    for (const sp of seekPoints) {
+      if (t + 0.1 >= sp.sec) current = sp;
+    }
+    setActiveStep(current.el);
+  });
+
+  initGalleryViewer();
 }
