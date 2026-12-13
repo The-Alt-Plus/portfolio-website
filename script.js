@@ -1169,8 +1169,8 @@ function renderLiminalShowcase(container) {
           <img src="assets/liminal-phantoms/lp-01-drawing-a03.jpg" alt="Architectural axonometric and technical plan A.03 for Liminal Phantoms" loading="lazy">
           <span class="ring-gallery-cap">01 / Drawing A.03</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-02-avatar-scan.jpg" data-ring-cap="02 // 3D-SCANNED DIGITAL AVATAR — Floating photogrammetry rock & lichen fragment (#thephantoms #digitalavatars)">
-          <img src="assets/liminal-phantoms/lp-02-avatar-scan.jpg" alt="Floating monochrome 3D-scanned rock and lichen fragment" loading="lazy">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-02-avatar-scan.gif" data-ring-cap="02 // 3D-SCANNED DIGITAL AVATAR — Rotating photogrammetry rock & lichen fragment (#thephantoms #digitalavatars)">
+          <img src="assets/liminal-phantoms/lp-02-avatar-scan.gif" alt="Animated 3D-scanned rock and lichen fragment" loading="lazy">
           <span class="ring-gallery-cap">02 / Digital Avatar Scan</span>
         </button>
         <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" data-ring-cap="03 // MONOLITH STUDY (MONO) — Wireframe spatial projection & gallery visitors wearing mixed-reality headsets">
@@ -1185,8 +1185,8 @@ function renderLiminalShowcase(container) {
           <img src="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" alt="Triennale Milano exhibition catalogue spread for Fantasmi Liminali" loading="lazy">
           <span class="ring-gallery-cap">05 / Exhibition Catalogue</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-06-behavioral-avatar.jpg" data-ring-cap="06 // BEHAVIORAL BIO-SCULPTURE — 3D scan & simulated blue particle array exploring epigenetic territory & parametric life">
-          <img src="assets/liminal-phantoms/lp-06-behavioral-avatar.jpg" alt="3D-scanned mound specimen with simulated blue point cloud" loading="lazy">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-06-behavioral-avatar.gif" data-ring-cap="06 // BEHAVIORAL BIO-SCULPTURE — 3D scan & simulated blue particle array exploring epigenetic territory & parametric life">
+          <img src="assets/liminal-phantoms/lp-06-behavioral-avatar.gif" alt="Animated 3D-scanned mound specimen with simulated blue point cloud" loading="lazy">
           <span class="ring-gallery-cap">06 / Behavioral Modeling</span>
         </button>
         <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-07-vr-visitor.jpg" data-ring-cap="07 // EMBODIED XR WALKTHROUGH — Visitor wearing XR headset following floor topography contour markings in Milano gallery">
@@ -1212,6 +1212,14 @@ function renderLiminalShowcase(container) {
         <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" data-ring-cap="12 // GRASSHOPPER GROWTH VECTORS — Procedural green branching tendrils and sprout tip nodes mapped over unrolled rock photogrammetry">
           <img src="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" alt="Computational green branching organism network and red tip nodes over unrolled rock surface" loading="lazy">
           <span class="ring-gallery-cap">12 / Growth Vector Map</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-13-monolith-growth-01.gif" data-ring-cap="13 // MONOLITH BASE COLONIZATION — Rhino wireframe simulation of pioneer flora growth spreading across the lower monolith">
+          <img src="assets/liminal-phantoms/lp-13-monolith-growth-01.gif" alt="Animated wireframe monolith showing base pioneer flora colonization" loading="lazy">
+          <span class="ring-gallery-cap">13 / Monolith Base Growth</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-14-monolith-growth-02.gif" data-ring-cap="14 // MONOLITH CROWN GROWTH — Rhino wireframe simulation of upward branching colonization at the monolith apex">
+          <img src="assets/liminal-phantoms/lp-14-monolith-growth-02.gif" alt="Animated wireframe monolith showing crown pioneer flora colonization" loading="lazy">
+          <span class="ring-gallery-cap">14 / Monolith Crown Growth</span>
         </button>
       </div>
     </div>
