@@ -46,14 +46,14 @@ const PROJECT_SPECS = {
     stack: ['Python', 'Rhino', 'Grasshopper', 'Mesh Topology', 'Fabrication Automation']
   },
   terrarium: {
-    eyebrow: '05 // LIVE IOT DIGITAL TWIN',
+    eyebrow: '05 // RETAKE/REUSE — WINTER PUBLIC SPACE & IOT TWIN',
     title: 'Winter Garden — Terrarium',
-    meta: 'UMARTS / UMEÅ UNIVERSITY  |  SWEDEN  |  IOT + GENERATIVE DESIGN',
-    thesis: 'Generative architecture connected to a live IoT sensor-to-Digital Twin WebSocket pipeline streaming real-time O₂ telemetry into Grasshopper.',
-    problem: 'Static architectural models fail to respond to live ecological and microclimatic performance data.',
-    system: 'Built a custom server/WebSocket pipeline streaming live O₂ sensor readings into Grasshopper to drive real-time digital twin visualization and fabrication.',
-    output: 'Exhibited at UmArts (Umeå), demonstrating closed-loop physical-to-digital environmental sensing.',
-    stack: ['Grasshopper', 'WebSockets / IoT', 'Digital Fabrication', 'Digital Twin', 'Data Viz']
+    meta: 'UMARTS / UMEÅ UNIVERSITY  |  DECEMBER 2022  |  COORDINATOR: MARIA LUNA NOBILE · LEAD: ALEJANDRO HAIEK COLL · TECH ADVISOR: TOMAS MENA',
+    thesis: 'Part of the UmArts Small Visionary Project "Retake/Reuse: experiments to reactivate public spaces", investigating how urban winter gardens generate regenerative social and ecological impact in Nordic cities through a full-scale responsive prototype and live O₂ Digital Twin.',
+    problem: 'Winter climates leave northern public courtyards underused while conventional architectural prototypes remain disconnected from real-time microclimatic and biological feedback.',
+    system: 'Installed as a pneumatic dome between Bildmuseet and Konsthögskolan (Umeå Arts Campus, Dec 3, 2022) with stepped Euro-pallet seating and micro-terrariums—paired with a live O₂ sensor-to-WebSocket pipeline streaming telemetry directly into Grasshopper (UMA + Circolo Scandinavo + Umeå Informatics UX Lab + Environmental Sciences).',
+    output: 'Exhibited at Umeå Arts Campus following a public roundtable at UMA, uniting participatory Nordic public space reactivation with closed-loop physical-to-digital environmental sensing.',
+    stack: ['UmArts / UMA', 'Participatory Public Space', 'O₂ IoT / WebSockets', 'Grasshopper Digital Twin', 'Pneumatic Prototype']
   },
   rematerializing: {
     eyebrow: '06 // CIRCULAR DIGITAL TWINS',
@@ -634,6 +634,9 @@ function initProjectModal() {
       if (key === 'sonic_object') {
         sbWrap.hidden = false;
         renderRingShowcase(sbWrap);
+      } else if (key === 'terrarium') {
+        sbWrap.hidden = false;
+        renderTerrariumShowcase(sbWrap);
       } else if (key === 'liminal') {
         sbWrap.hidden = false;
         renderLiminalShowcase(sbWrap);
@@ -1127,6 +1130,93 @@ function renderTradesShowcase(container) {
       </div>
     </div>
   `;
+}
+
+function renderTerrariumShowcase(container) {
+  container.innerHTML = `
+    <div class="ring-gallery-section lp-showcase-section">
+      <div class="ring-gallery-head">
+        <span class="ring-gallery-kicker">LIVE O₂ SENSOR-TO-3D DIGITAL TWIN CAPTURE</span>
+        <span class="ring-gallery-note">WebSocket stream from Glitch server into Grasshopper driving live O₂ concentration feedback inside the 3D Rhino dome model — <a href="https://www.umarts.se/visionary_projects/the-winter-garden/" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official UmArts Project Page ↗</a></span>
+      </div>
+
+      <div class="lp-videos-grid">
+        <div class="lp-video-card lp-video-card--contain">
+          <video controls playsinline loop muted preload="metadata" poster="assets/winter-garden/wg-server-telemetry-poster.jpg">
+            <source src="assets/winter-garden/wg-server-telemetry.mp4" type="video/mp4">
+          </video>
+          <span class="ring-gallery-cap">01 / WebSocket Server (Glitch) → Grasshopper LISTENING Node — 00:26</span>
+        </div>
+        <div class="lp-video-card lp-video-card--lightbg">
+          <video controls playsinline loop muted preload="metadata" poster="assets/winter-garden/wg-o2-3d-twin-poster.jpg">
+            <source src="assets/winter-garden/wg-o2-3d-twin.mp4" type="video/mp4">
+          </video>
+          <span class="ring-gallery-cap">02 / Live O₂ Concentration (Field 1 &amp; 2) → 3D Dome Twin — 00:35</span>
+        </div>
+      </div>
+
+      <div class="ring-gallery-head lp-gallery-head">
+        <span class="ring-gallery-kicker">SITE, FORM-FINDING, FABRICATION &amp; TELEMETRY ARCHIVE</span>
+        <span class="ring-gallery-note">Site context, Kangaroo dynamic relaxation, unrolled gore fabrication, Euro-pallet assembly &amp; O₂ sensor cloches — click any frame to enlarge</span>
+      </div>
+
+      <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
+        <div class="ring-gallery-feature-bar">
+          <span class="ring-gallery-feature-caption" id="ringGalleryFeatureCaption"></span>
+          <button type="button" class="ring-gallery-feature-close" id="ringGalleryFeatureClose" aria-label="Close enlarged view">×</button>
+        </div>
+        <img id="ringGalleryFeatureImg" src="" alt="">
+      </div>
+
+      <div class="ring-gallery-grid ring-gallery-grid--four">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-01-aerial-dome.jpg" data-ring-cap="01 // ARTS CAMPUS SITE CONTEXT — Aerial photograph of the blue pneumatic Winter Garden dome installed in the courtyard between Bildmuseet and Umeå School of Architecture along the Umeälven river (Photo: Sven-Erik Hilberer)">
+          <img src="assets/winter-garden/wg-01-aerial-dome.jpg" alt="Aerial view of the blue inflatable Winter Garden dome between Bildmuseet and Umeå School of Architecture" loading="lazy">
+          <span class="ring-gallery-cap">01 / Aerial Site View (Sven-Erik Hilberer)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-11-river-panorama.jpg" data-ring-cap="02 // RIVERFRONT PANORAMA — Wide view of Umeå Arts Campus reflected in the icy Umeälven river showing the translucent dome between Bildmuseet and UMA (Photo: Sven-Erik Hilberer)">
+          <img src="assets/winter-garden/wg-11-river-panorama.jpg" alt="Riverside view of the inflated Winter Garden dome at Umeå Arts Campus" loading="lazy">
+          <span class="ring-gallery-cap">02 / Riverfront Context (Sven-Erik Hilberer)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-02-winter-exterior.jpg" data-ring-cap="03 // PUBLIC ACTIVATION (DEC 3, 2022) — Visitors gathering in winter conditions outside the translucent inflatable pavilion on the Arts Campus courtyard (Photo: Alejandro Haiek)">
+          <img src="assets/winter-garden/wg-02-winter-exterior.jpg" alt="Visitors gathered outside the translucent blue Winter Garden dome in snow at Umeå Arts Campus" loading="lazy">
+          <span class="ring-gallery-cap">03 / Public Launch (Alejandro Haiek)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-03-golden-hour.jpg" data-ring-cap="04 // NORDIC WINTER MICROCLIMATE — Backlit frosted membrane glowing at low Arctic sun with visitor silhouettes inside the shared heated space (Photo: Rebecca Rudolph)">
+          <img src="assets/winter-garden/wg-03-golden-hour.jpg" alt="Golden-hour silhouette view through the frosted Winter Garden dome membrane" loading="lazy">
+          <span class="ring-gallery-cap">04 / Frosted Dome Light (Rebecca Rudolph)</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-07-dynamic-relaxation.gif" data-ring-cap="05 // DYNAMIC RELAXATION SIMULATION — Grasshopper + Kangaroo pneumatic inflation form-finding relaxing the flat radial pattern into the circular dome membrane">
+          <img src="assets/winter-garden/wg-07-dynamic-relaxation.gif" alt="Animated Kangaroo dynamic relaxation form-finding simulation inflating the circular Winter Garden dome in Rhino and Grasshopper" loading="lazy">
+          <span class="ring-gallery-cap">05 / Dynamic Relaxation (GIF)</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-05-section.jpg" data-ring-cap="06 // ARCHITECTURAL SECTION — Inflatable envelope, positive-pressure air blower, stacked Euro-pallet landscape &amp; micro-terrarium domes">
+          <img src="assets/winter-garden/wg-05-section.jpg" alt="Architectural cross-section drawing of people inhabiting stepped Euro-pallets inside the pneumatic dome" loading="lazy">
+          <span class="ring-gallery-cap">06 / Dome Cross-Section</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-06-radial-plan.png" data-ring-cap="07 // RADIAL AMPHITHEATER PLAN — Concentric modular Euro-pallet assembly inside the circular dome footprint for public discussions and gatherings">
+          <img src="assets/winter-garden/wg-06-radial-plan.png" alt="Architectural plan diagram of radial modular Euro-pallet seating rings inside the dome" loading="lazy">
+          <span class="ring-gallery-cap">07 / Radial Assembly Plan</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-08-fab-tools.jpg" data-ring-cap="08 // MEMBRANE FABRICATION KIT — Blue polyethylene film roll paired with a household heat-sealing iron, parchment paper, straightedges, scissors &amp; plotted pattern guides (Photo: Rebecca Rudolph)">
+          <img src="assets/winter-garden/wg-08-fab-tools.jpg" alt="Flat-lay of translucent blue polyethylene film, heat-sealing iron, baking paper, spirit level, and plotted cutting templates" loading="lazy">
+          <span class="ring-gallery-cap">08 / Seam Welding Kit (Rebecca Rudolph)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-09-fab-templates.jpg" data-ring-cap="09 // FULL-SCALE GORE CUTTING — Aligning and cutting numbered full-scale gore templates (strips 3–6) across the UMA studio floor before heat-welding the seams (Photo: Alejandro Haiek)">
+          <img src="assets/winter-garden/wg-09-fab-templates.jpg" alt="Team member kneeling on large numbered paper patterns to cut a long blue polyethylene gore strip" loading="lazy">
+          <span class="ring-gallery-cap">09 / Full-Scale Patterning (Alejandro Haiek)</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-10-interior-pallets.jpg" data-ring-cap="10 // INTERIOR ASSEMBLY &amp; NIGHT TEST — Radial Euro-pallet amphitheater assembled under the inflated envelope with glowing O₂ cloches and Bildmuseet behind">
+          <img src="assets/winter-garden/wg-10-interior-pallets.jpg" alt="Night interior view inside the inflated Winter Garden dome showing stepped wooden pallets and glowing blue terrarium cloches" loading="lazy">
+          <span class="ring-gallery-cap">10 / Interior Assembly &amp; Pallets</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" data-ring-cap="11 // LIVE O₂ TELEMETRY PROTOTYPE — Glass-cloche terrarium instrumented with an Oxygen Sensor Pro and LED indicators streaming real-time ecological data via WebSocket into Grasshopper (Photo: Rebecca Rudolph)">
+          <img src="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" alt="Glass cloche terrarium with wired Oxygen Sensor Pro electronics glowing inside the dome" loading="lazy">
+          <span class="ring-gallery-cap">11 / O₂ Sensor Cloche (Rebecca Rudolph)</span>
+        </button>
+      </div>
+    </div>
+  `;
+  initGalleryViewer();
 }
 
 function renderLiminalShowcase(container) {

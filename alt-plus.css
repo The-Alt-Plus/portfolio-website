@@ -2320,13 +2320,38 @@ body.light-mode .ring-step.is-active {
   border: none;
 }
 
+.lp-video-card--contain video {
+  object-fit: contain;
+  background: #141414;
+}
+
+.lp-video-card--lightbg video {
+  object-fit: contain;
+  background: #ffffff;
+}
+
 .ring-gallery-grid--four {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.ring-gallery-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ring-gallery-item--drawing img {
+  object-fit: contain;
+  background: #f5f5f3;
+}
+
+.ring-gallery-item--darkbg img {
+  object-fit: contain;
+  background: #000000;
+}
+
 @media (max-width: 780px) {
   .lp-videos-grid,
-  .ring-gallery-grid--four {
+  .ring-gallery-grid--four,
+  .ring-gallery-grid--three {
     grid-template-columns: 1fr;
   }
 }
