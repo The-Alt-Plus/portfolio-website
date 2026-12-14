@@ -171,6 +171,7 @@ function initFeaturedOverlay() {
 
   const video = document.getElementById('featuredRingVideo');
   const closeBtn = document.getElementById('closeFeaturedOverlay');
+  const openProjectBtn = document.getElementById('featuredOpenProject');
 
   const closeOverlay = () => {
     overlay.classList.remove('is-open');
@@ -196,6 +197,19 @@ function initFeaturedOverlay() {
 
   if (closeBtn) closeBtn.addEventListener('click', closeOverlay);
 
+  if (openProjectBtn) {
+    openProjectBtn.addEventListener('click', () => {
+      closeOverlay();
+      const objectsSection = document.getElementById('objects');
+      if (objectsSection) {
+        const sectionDropdown = objectsSection.querySelector(':scope > details.section-dropdown');
+        if (sectionDropdown) sectionDropdown.open = true;
+        const ringDropdown = objectsSection.querySelector('details.entry-dropdown');
+        if (ringDropdown) ringDropdown.open = true;
+      }
+    });
+  }
+
   overlay.addEventListener('click', e => {
     if (e.target === overlay) closeOverlay();
   });
@@ -207,16 +221,11 @@ function initFeaturedOverlay() {
   });
 }
 
-/* 1. Paper / Matte Charcoal Mode Toggle (and Light / Dark on Alt+) */
+/* 1. ON/OFF Mode Toggle (Swiss White Document ↔ Dark Mode, and Dark ↔ Light on Alt+) */
 function initThemeToggle() {
   const btn = document.getElementById('modeToggle');
   if (!btn) return;
-  const isAltPlus = Boolean(document.querySelector('.top-nav-brand'));
-  const labelFor = isToggled => (
-    isAltPlus
-      ? (isToggled ? 'MODE: LIGHT' : 'ON / OFF')
-      : (isToggled ? 'MODE: INK' : 'PAPER / INK')
-  );
+  const labelFor = isToggled => (isToggled ? 'MODE: LIGHT' : 'ON / OFF');
   const saved = localStorage.getItem('tm_theme');
   if (saved === 'light') {
     document.body.classList.add('light-mode');
