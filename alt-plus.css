@@ -1,53 +1,49 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;700&family=Geist:wght@200;300;400;500&family=Syne:wght@700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Syne:wght@700;800&display=swap');
 
 /* ==========================================================================
-   The Alt Plus — Avant-Garde Industrial / Bauhaus / Ambient-Glitch Identity
-   References: Nine Inch Nails × Bauhaus Dessau × Aphex Twin / Warp Records
-   Palette: Strictly Black, White, Signal Red, and Neutral Gray
+   The Alt Plus · Industrial / Bauhaus Editorial Identity
+   References: Nine Inch Nails × Bauhaus Dessau × Zine Print
+   Palette: Matte Charcoal, Warm Paper, Signal Red, and Neutral Gray
    ========================================================================== */
 :root {
-  --bg: #0a0a0a;
-  --bg-panel: #141414;
-  --fg: #f2f2f2;
-  --muted: #828282;
+  --bg: #141413;
+  --bg-panel: #1c1b19;
+  --bg-soft: #1c1b19;
+  --fg: #f4f1ea;
+  --ink: #f4f1ea;
+  --muted: #9a9488;
+  --ink-muted: #9a9488;
   --signal: #e1251b;   /* Bauhaus / NIN Signal Red */
-  --line: rgba(255, 255, 255, 0.16);
-  --line-strong: rgba(255, 255, 255, 0.82);
+  --line: rgba(244, 241, 234, 0.2);
+  --line-strong: rgba(244, 241, 234, 0.85);
 
-  --display: 'Syne', 'Helvetica Neue', sans-serif;
-  --sans: 'Helvetica Neue', 'Geist', Helvetica, Arial, sans-serif;
-  --mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+  --display: 'Syne', Georgia, sans-serif;
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'Newsreader', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
 
   --edge: clamp(1.5rem, 3vw, 3.4rem);
   --section-gap: clamp(6.5rem, 11vw, 11.5rem);
   --content-inset: 13%;
 }
 
-/* Light Theme — Bauhaus Print (Strict White, Black, Signal Red & Neutral Gray) */
+/* Light Theme · Warm Paper Print (Warm Paper, Ink, Signal Red & Neutral Gray) */
 body.light-mode {
-  --bg: #f5f5f5;
-  --bg-panel: #e9e9e9;
-  --fg: #0a0a0a;
-  --muted: #666666;
+  --bg: #f4f1ea;
+  --bg-panel: #eae5d9;
+  --bg-soft: #eae5d9;
+  --fg: #1a1917;
+  --ink: #1a1917;
+  --muted: #5a564e;
+  --ink-muted: #5a564e;
   --signal: #e1251b;
-  --line: rgba(10, 10, 10, 0.18);
-  --line-strong: rgba(10, 10, 10, 0.82);
-}
-
-body.light-mode::before {
-  opacity: 0.03;
-  background-image:
-    repeating-linear-gradient(
-      0deg,
-      rgba(10, 10, 10, 0.45) 0px,
-      rgba(10, 10, 10, 0.45) 1px,
-      transparent 1px,
-      transparent 3px
-    );
+  --line: rgba(26, 25, 23, 0.2);
+  --line-strong: #1a1917;
 }
 
 body.light-mode .top-nav {
-  background-color: rgba(245, 245, 245, 0.94);
+  background-color: #f4f1ea;
 }
 
 body.light-mode .glitch-title::after {
@@ -100,22 +96,16 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Subtle analog tape grain + faint CRT scanlines (NIN / Warp print texture) */
+/* Subtle inline SVG fractalNoise paper/tape grain overlay */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 900;
-  opacity: 0.045;
-  background-image:
-    repeating-linear-gradient(
-      0deg,
-      rgba(231, 227, 217, 0.5) 0px,
-      rgba(231, 227, 217, 0.5) 1px,
-      transparent 1px,
-      transparent 3px
-    );
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
 }
 
 a {
@@ -146,8 +136,7 @@ button {
   justify-content: space-between;
   gap: 1rem 2rem;
   padding: 1rem var(--edge);
-  background-color: rgba(10, 10, 10, 0.92);
-  backdrop-filter: blur(8px);
+  background-color: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 
@@ -249,7 +238,7 @@ body.section-expanded .top-nav-brand,
 }
 
 /* ==========================================================================
-   Hero — Asymmetric 2x2 Bauhaus Grid + Glitch Wordmark + Live Oscilloscope
+   Hero · Asymmetric 2x2 Bauhaus Grid + Glitch Wordmark
    ========================================================================== */
 .hero {
   position: relative;
@@ -708,6 +697,7 @@ main {
   flex-direction: column;
   justify-content: center;
   padding-bottom: clamp(2rem, 5svh, 4rem);
+  scroll-margin-top: var(--nav-h, 58px);
 }
 
 main:has(.section-dropdown[open]),
@@ -911,14 +901,19 @@ main.has-open-section {
 }
 
 .about-lead {
-  font-family: var(--sans);
-  font-size: clamp(1.85rem, min(3.9vw, 6svh), 3.9rem);
-  font-weight: 300;
-  letter-spacing: -0.035em;
-  line-height: 1.04;
+  font-family: var(--serif);
+  font-size: clamp(2rem, min(4.3vw, 6.4svh), 4.2rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
   max-width: 24ch;
   margin: 0;
   color: var(--fg);
+}
+
+.about-lead em {
+  font-style: italic;
+  color: var(--signal);
 }
 
 .about-liner-body {
@@ -1224,12 +1219,15 @@ main.has-open-section {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   padding: 0.5rem 0.85rem;
-  border: 1px solid var(--line-strong);
+  border: 1.5px solid var(--line-strong);
+  box-shadow: 3px 3px 0 var(--line-strong);
   color: var(--fg);
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease, color 140ms ease, border-color 140ms ease;
 }
 
 .archive-link:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--signal);
   background-color: var(--signal);
   border-color: var(--signal);
   color: #ffffff;
@@ -1290,8 +1288,7 @@ main.has-open-section {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(5, 5, 5, 0.78);
-  backdrop-filter: blur(4px);
+  background: rgba(20, 20, 19, 0.82);
   z-index: 200;
   opacity: 0;
   pointer-events: none;
@@ -1607,7 +1604,7 @@ main.has-open-section {
 }
 
 /* ==========================================================================
-   Footer — 3-Column Industrial Monograph Footer
+   Footer · 3-Column Hairline Footer
    ========================================================================== */
 .site-footer {
   margin-top: 0;
@@ -1630,6 +1627,18 @@ main.has-open-section {
 
 .site-footer a:hover {
   color: var(--signal);
+}
+
+.site-footer-colophon {
+  grid-column: 1 / -1;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  font-size: 0.64rem;
+  color: var(--muted);
 }
 
 /* ==========================================================================
@@ -1661,11 +1670,11 @@ main.has-open-section {
     align-items: flex-start;
     gap: 1.1rem;
     padding: 1.4rem var(--edge) 1.6rem;
-    background-color: rgba(10, 10, 10, 0.98);
+    background-color: var(--bg);
     border-bottom: 1px solid var(--line-strong);
   }
   body.light-mode .top-nav .find-links {
-    background-color: rgba(245, 245, 245, 0.98);
+    background-color: var(--bg);
   }
   .top-nav .find-links.open {
     display: flex;
@@ -2377,4 +2386,122 @@ body.light-mode .ring-step.is-active {
   height: 100%;
   border: none;
   display: block;
+}
+
+/* ==========================================================================
+   Featured Project Overlay on Load (Ring of Sound · Blurred Page Backdrop)
+   ========================================================================== */
+body.has-featured-overlay {
+  overflow: hidden;
+}
+
+body > .top-nav,
+body > .hero,
+body > main,
+body > .site-footer {
+  transition: filter 320ms ease, transform 320ms ease, opacity 320ms ease;
+}
+
+body.has-featured-overlay > .top-nav,
+body.has-featured-overlay > .hero,
+body.has-featured-overlay > main,
+body.has-featured-overlay > .site-footer {
+  filter: blur(12px);
+  transform: scale(1.01);
+  pointer-events: none;
+  user-select: none;
+}
+
+.featured-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 240;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 3vw, 2.25rem);
+  background: rgba(20, 20, 19, 0.34);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 260ms ease, visibility 260ms ease;
+}
+
+body.light-mode .featured-overlay {
+  background: rgba(244, 241, 234, 0.42);
+}
+
+.featured-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.featured-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.45rem;
+  width: min(100%, calc(76dvh * 9 / 16));
+  max-height: calc(100dvh - 2rem);
+}
+
+.featured-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  font-family: var(--mono);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--fg);
+  background: transparent;
+  border: none;
+  padding: 0;
+  transition: color 140ms ease, transform 140ms ease;
+}
+
+.featured-close:hover,
+.featured-close:focus-visible {
+  color: var(--signal);
+  transform: scale(1.08);
+  outline: none;
+}
+
+.featured-video-wrap {
+  width: 100%;
+  max-height: 76dvh;
+  aspect-ratio: 9 / 16;
+  background: #050506;
+  overflow: hidden;
+}
+
+.featured-video-wrap video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #050506;
+}
+
+@media (max-width: 560px) {
+  .featured-stage {
+    width: min(100%, calc(72dvh * 9 / 16));
+  }
+  .featured-video-wrap {
+    max-height: 72dvh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body > .top-nav,
+  body > .hero,
+  body > main,
+  body > .site-footer,
+  .featured-overlay {
+    transition: none;
+  }
 }

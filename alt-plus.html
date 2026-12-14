@@ -4,14 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>The Alt Plus — Design Research, Sound Objects, Architecture &amp; Exhibitions</title>
+  <title>The Alt Plus · Design Research, Sound Objects, Architecture &amp; Exhibitions</title>
   <meta name="description"
-    content="The Alt Plus — Independent design-research and artistic studio translating design experiences, data, and sound into physical form through digital fabrication, architecture, exhibitions, and teaching.">
+    content="The Alt Plus: independent design-research and artistic studio working across architecture, sound, digital fabrication, exhibitions, and teaching.">
   <link rel="icon" type="image/svg+xml" href="assets/alt-plus-favicon.svg">
-  <link rel="stylesheet" href="alt-plus.css?v=20261213i">
+  <link rel="stylesheet" href="alt-plus.css?v=20261214d">
 </head>
 
-<body>
+<body class="has-featured-overlay">
 
   <!-- ====================================================================
        TOP HORIZONTAL NAVIGATION BAR
@@ -41,11 +41,11 @@
   </nav>
 
   <!-- ====================================================================
-       HERO — Asymmetric 2x2 Bauhaus Grid
+       HERO · Asymmetric 2x2 Bauhaus Grid
        ==================================================================== -->
   <header class="hero" id="top">
     <div class="hero-identity">
-      <div class="hero-morph" tabindex="0" aria-label="The Alt Plus">
+      <a href="#categories" class="hero-morph" aria-label="The Alt Plus · Jump to categories" title="Jump to categories ↓">
         <div class="hero-logo-stage" aria-hidden="true">
           <svg class="hero-logo-svg" viewBox="0 0 620 124" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="6" y="6" width="112" height="112" fill="var(--signal)"/>
@@ -60,7 +60,7 @@
           </svg>
         </div>
         <h1 class="glitch-title" data-text="THE ALT+">THE ALT<span>+</span></h1>
-      </div>
+      </a>
     </div>
 
     <div class="hero-links-wrap">
@@ -68,9 +68,9 @@
     </div>
   </header>
 
-  <main>
+  <main id="categories">
     <!-- ====================================================================
-         01 PRACTICE — Editorial Statement + Bio
+         01 PRACTICE · Statement + Bio
          ==================================================================== -->
     <section class="section" id="practice">
       <details class="section-dropdown">
@@ -100,8 +100,7 @@
               </div>
 
               <p class="about-lead">
-                Systems across architecture, art, media, and technology—materializing layered objects rooted in
-                computation, data, and digital fabrication.
+                Systems across architecture, art, media, <em>and</em> technology, building physical objects from computation, data, and digital fabrication.
               </p>
 
               <div class="about-liner-body">
@@ -117,7 +116,7 @@
                     <span class="about-note-id">[02]</span>
                     <div>
                       <span class="about-note-key">GENERATIVE SYSTEMS</span>
-                      <span class="about-note-val">Data-driven arguments, computation &amp; layered meaning</span>
+                      <span class="about-note-val">Data-driven geometry, computation &amp; material output</span>
                     </div>
                   </div>
                   <div class="about-note">
@@ -131,18 +130,16 @@
 
                 <div class="about-copy">
                   <p>
-                    <strong>The Alt Plus</strong> is a multidisciplinary studio bringing together architecture, design,
-                    art, research, media, technology, and education<sup class="note-ref">[01]</sup>. Its focus is
-                    building systems that navigate across these disciplines to materialize objects with multiple layers
-                    of meaning—each directly connected to its generative argument and underlying data<sup
-                      class="note-ref">[02]</sup>.
+                    <strong>The Alt Plus</strong> is an independent studio working across architecture, design, art,
+                    research, media, technology, and education<sup class="note-ref">[01]</sup>. The practice builds
+                    systems that connect these fields into physical objects and spaces, each tied directly to its
+                    underlying data and fabrication logic<sup class="note-ref">[02]</sup>.
                   </p>
                   <p>
-                    Leveraging computation, <strong>digital fabrication</strong>, and <strong>teaching</strong><sup
-                      class="note-ref">[03]</sup>, the studio moves fluidly across scales—from sonic wearables and
-                    sculptural installations to acoustic architecture, circular 3D-scanned material archives, planetary
-                    environmental research, and international master-level studios and workshops across Europe and the
-                    United States.
+                    Using computation, <strong>digital fabrication</strong>, and <strong>teaching</strong><sup
+                      class="note-ref">[03]</sup>, the work spans sonic wearables, sculptural installations, acoustic
+                    architecture, 3D-scanned circular material archives, territorial research, and master-level studios
+                    and workshops across Europe and the United States.
                   </p>
                 </div>
               </div>
@@ -153,7 +150,7 @@
     </section>
 
     <!-- ====================================================================
-         02 OBJECTS, SOUND & EXHIBITIONS — 3-Column Editorial Index
+         02 OBJECTS, SOUND & EXHIBITIONS · 3-Column Index
          ==================================================================== -->
     <section class="section" id="objects">
       <details class="section-dropdown">
@@ -176,7 +173,7 @@
               <summary class="entry">
                 <span class="entry-meta">The Alt+ // Sonic Wearable Concept</span>
                 <span class="entry-arrow" aria-hidden="true">+</span>
-                <span class="entry-title">Ring of Sound — Berlin 01</span>
+                <span class="entry-title">Ring of Sound · Berlin 01</span>
                 <span class="entry-hover-preview" aria-hidden="true">
                   <img src="assets/ring-of-sound/poster.jpg" alt="" loading="lazy">
                 </span>
@@ -188,7 +185,7 @@
                   </video>
                 </div>
                 <p class="ring-inline-summary">
-                  A wearable memory vessel that translates fleeting urban soundscapes into an intimate keepsake—keeping the atmosphere of a place physically with you, free of screens.
+                  A wearable object shaped from urban sound recordings, turning the acoustic character of a place in Berlin into a 3D-printed titanium ring linked to its audio track.
                 </p>
                 <div class="ring-inline-strip" aria-label="Process and physical prototype studies">
                   <button type="button" class="ring-inline-thumb" data-inspect="sonic_object" aria-label="Inspect Grasshopper solver and wireframe ring mesh">
@@ -216,16 +213,34 @@
                 <span class="entry-meta">With KuZo // Sculptural Object</span>
                 <span class="entry-arrow" aria-hidden="true">+</span>
                 <span class="entry-title">Puercoespín</span>
+                <span class="entry-hover-preview" aria-hidden="true">
+                  <img src="assets/puercoespin/pk-01-steel-front.jpg" alt="" loading="lazy">
+                </span>
               </summary>
               <div class="entry-preview">
-                <div class="entry-preview-media" data-inspect="vilnius" title="Open project">
-                  <svg viewBox="0 0 320 200" fill="none">
-                    <path d="M55 155 L160 36 L265 155" stroke="#f2f2f2" stroke-width="1.4"/>
-                    <path d="M90 155 L160 66 L230 155" stroke="#e1251b" stroke-width="1.6"/>
-                    <line x1="160" y1="36" x2="160" y2="165" stroke="#828282" stroke-dasharray="3 3"/>
-                  </svg>
+                <div class="entry-preview-media entry-preview-media--photo" data-inspect="puercoespin" title="Open project">
+                  <img src="assets/puercoespin/pk-01-steel-front.jpg" alt="Puercoespín stainless steel sculpture by KuZo: symmetrical front view of bent triangular sheet ribbons" loading="lazy">
                 </div>
-                <button type="button" class="entry-open-btn" data-inspect="vilnius">Open Project ↗</button>
+                <p class="ring-inline-summary">
+                  Collaboration with Berlin-based artist Zoltan Kunckel (KuZo): custom Rhino/Grasshopper morphogenesis and Karamba3D structural FEA scaling his waterjet-cut <em>Serie A-tiras</em> stainless-steel sculpture (23 × 23.8 × 33 cm) into a ~2.58 × 1.51 m architectural display object.
+                </p>
+                <div class="ring-inline-strip" aria-label="Puercoespín steel sculpture, algorithmic morphogenesis, architectural scale, and Karamba3D FEA">
+                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect 3/4 view of KuZo stainless steel sculpture">
+                    <img src="assets/puercoespin/pk-02-steel-perspective.jpg" alt="Three-quarter perspective of curved stainless steel ribs in KuZo Puercoespín sculpture" loading="lazy">
+                  </button>
+                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect Grasshopper algorithmic strip unfolding simulation">
+                    <img src="assets/puercoespin/pk-08-morph-unfold.jpg" alt="Parametric ribbons unfolding from flat triangular V-cut pattern in Grasshopper" loading="lazy">
+                  </button>
+                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect architectural-scale front elevation render">
+                    <img src="assets/puercoespin/pk-10-arch-front.jpg" alt="Architectural-scale front elevation render of scaled Puercoespín shell" loading="lazy">
+                  </button>
+                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect Karamba3D FEA displacement analysis">
+                    <img src="assets/puercoespin/pk-12-fea-displacement.jpg" alt="Karamba3D FEA displacement heatmap and 2.02 cm nodal readout in Grasshopper" loading="lazy">
+                  </button>
+                </div>
+                <div class="entry-preview-actions">
+                  <button type="button" class="entry-open-btn" data-inspect="puercoespin">Open Sculpture &amp; FEA Archive ↗</button>
+                </div>
               </div>
             </details>
           </div>
@@ -250,7 +265,7 @@
                   </video>
                 </div>
                 <p class="ring-inline-summary">
-                  <em>North Pole — The rebirth of a landscape</em> (24th Triennale di Milano, <em>#inequalities</em>): following the territorial violence of clearcuts, pioneer species cooperate in chains of interrelations over scars where stones become islands of survival—sensorially performing the ecologies of aftermath across meta-temporalities beyond geopolitics.
+                  <em>North Pole: The rebirth of a landscape</em> (24th Triennale di Milano, <em>#inequalities</em>): after clearcuts scar polar terrain, pioneer species colonize stones as islands of survival, tracing ecological recovery across deep timescales beyond political borders.
                 </p>
                 <div class="ring-inline-strip" aria-label="Exhibition drawings, motion studies, and documentation">
                   <button type="button" class="ring-inline-thumb" data-inspect="liminal" aria-label="Inspect architectural drawing A.03">
@@ -286,14 +301,14 @@
                 <div class="entry-preview-media entry-preview-media--iframe">
                   <iframe
                     src="https://www.youtube.com/embed/eYFBifVDTRo?rel=0"
-                    title="Trades of Cultural Capital — Favara Countless Cities &amp; Venice Biennale 2021"
+                    title="Trades of Cultural Capital · Favara Countless Cities &amp; Venice Biennale 2021"
                     loading="lazy"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen></iframe>
                 </div>
                 <p class="ring-inline-summary">
-                  Multi-scalar spatial narrative for the Caracas Pavilion at the Favara Countless Cities Biennial and Venice Biennale Off-Site Pavilion—translating grassroots cultural infrastructure into CNC-sculpted territorial artifacts.
+                  Multi-scalar spatial exhibition for the Caracas Pavilion at the Favara Countless Cities Biennial and Venice Biennale Off-Site Pavilion, combining GIS territorial data and CNC-milled artifacts.
                 </p>
                 <div class="entry-preview-actions">
                   <button type="button" class="entry-open-btn" data-inspect="trades">Open Project &amp; Film ↗</button>
@@ -311,7 +326,7 @@
               <summary class="entry">
                 <span class="entry-meta">UmArts / Umeå // 2022 &amp; 2024</span>
                 <span class="entry-arrow" aria-hidden="true">+</span>
-                <span class="entry-title">Winter Garden — Terrarium</span>
+                <span class="entry-title">Winter Garden · Terrarium</span>
                 <span class="entry-hover-preview" aria-hidden="true">
                   <img src="assets/winter-garden/wg-03-golden-hour.jpg" alt="" loading="lazy">
                 </span>
@@ -321,7 +336,7 @@
                   <img src="assets/winter-garden/wg-03-golden-hour.jpg" alt="Backlit pneumatic Winter Garden dome with silhouettes of visitors inside on the Umeå Arts Campus courtyard" loading="lazy">
                 </div>
                 <p class="ring-inline-summary">
-                  <em>Retake/Reuse: The Winter Garden</em> (UmArts Small Visionary Project, Umeå Arts Campus, Dec 2022): full-scale pneumatic winter public space between Bildmuseet and Konsthögskolan paired with a live O₂ sensor-to-Grasshopper WebSocket Digital Twin.
+                  <em>Retake/Reuse: The Winter Garden</em> (UmArts Small Visionary Project, Umeå Arts Campus, Dec 2022): full-scale pneumatic winter pavilion between Bildmuseet and Konsthögskolan connected to a live O₂ sensor-to-Grasshopper WebSocket Digital Twin.
                 </p>
                 <div class="ring-inline-strip" aria-label="Winter Garden fabrication, form-finding, sensor hardware, and 3D digital twin telemetry">
                   <button type="button" class="ring-inline-thumb" data-inspect="terrarium" aria-label="Inspect full-scale polyethylene membrane gore fabrication">
@@ -368,7 +383,7 @@
     </section>
 
     <!-- ====================================================================
-         03 ARCHITECTURE, TEACHING & SYMPOSIA — 3-Column Editorial Index
+         03 ARCHITECTURE, TEACHING & SYMPOSIA · 3-Column Index
          ==================================================================== -->
     <section class="section" id="architecture">
       <details class="section-dropdown">
@@ -419,7 +434,7 @@
               </div>
             </details>
 
-            <a href="projects.html" class="archive-link">Full 10-Project Index ↗</a>
+            <a href="projects.html" class="archive-link">Full 11-Project Index ↗</a>
           </div>
 
           <!-- Column 2: Teaching & Master Studios -->
@@ -428,7 +443,7 @@
 
             <details class="entry-dropdown">
               <summary class="entry">
-                <span class="entry-meta">Umeå University // 2022—Present</span>
+                <span class="entry-meta">Umeå University // 2022–Present</span>
                 <span class="entry-arrow" aria-hidden="true">+</span>
                 <span class="entry-title">Master in Architecture Studio</span>
               </summary>
@@ -538,16 +553,20 @@
   </main>
 
   <!-- ====================================================================
-       MONGRAPH FOOTER — 3-Column Hairline Footer
+       FOOTER · 3-Column Hairline Footer
        ==================================================================== -->
   <footer class="site-footer">
-    <div>The Alt Plus — Founded by Tomás Mena</div>
+    <div>The Alt Plus · Founded by Tomás Mena</div>
     <div><a href="index.html">Powered by Tomás Mena ↗</a></div>
     <div>© 2026 Berlin</div>
+    <div class="site-footer-colophon">
+      <span>COLOPHON: TYPESET IN SYNE, INSTRUMENT SERIF, NEWSREADER &amp; IBM PLEX MONO</span>
+      <span>UPDATED DEC 2026 · STATIC HTML · NO TRACKERS · NO COOKIES</span>
+    </div>
   </footer>
 
   <!-- ====================================================================
-       EDITORIAL SPEC MODAL (Warm Stone Paper & Ink)
+       PROJECT SPEC MODAL
        ==================================================================== -->
   <div class="modal-backdrop" id="modalBackdrop"></div>
   <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="specModalTitle">
@@ -583,7 +602,21 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261213a"></script>
+  <!-- ====================================================================
+       FEATURED PROJECT OVERLAY ON LOAD (Ring of Sound · Berlin 01)
+       ==================================================================== -->
+  <div class="featured-overlay is-open" id="featuredOverlay" role="dialog" aria-modal="true" aria-label="Featured project: Ring of Sound" aria-hidden="false">
+    <div class="featured-stage">
+      <button type="button" class="featured-close" id="closeFeaturedOverlay" aria-label="Close featured project overlay">×</button>
+      <div class="featured-video-wrap">
+        <video id="featuredRingVideo" autoplay muted loop playsinline controls preload="auto" poster="assets/ring-of-sound/poster.jpg">
+          <source src="assets/ring-of-sound/berlin-01-ring-of-sound.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261214d"></script>
 </body>
 
 </html>

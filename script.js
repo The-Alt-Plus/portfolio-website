@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Tomás Mena — Portfolio Interactive Logic
-   Storyline Schema: ON/OFF Mode, Parametric Canvas, Split Carousels,
-   CV Asset Drawer, Project Spec Modal, Filters & Clipboard Copy
+   Tomás Mena · Portfolio Interactive Logic
+   ON/OFF Mode, Mobile Nav, CV Asset Drawer, Project Spec Modal,
+   Catalog Filters, Showcases & Clipboard Copy
    ========================================================================== */
 
 const PROJECT_SPECS = {
@@ -9,10 +9,10 @@ const PROJECT_SPECS = {
     eyebrow: '01 // DIGITAL TWIN & PRODUCT OWNERSHIP',
     title: 'Priedemann Digital Twin & Custom AEC Tools',
     meta: '2023–PRESENT  |  BERLIN, GERMANY  |  PRODUCT OWNER & SENIOR PM 3D',
-    thesis: 'Bridging Agile software product ownership and high-complexity parametric façade engineering inside scalable Digital Twin environments.',
+    thesis: 'Connecting Agile software product ownership and parametric façade engineering inside Digital Twin environments.',
     problem: 'Complex commercial building envelopes suffer from fragmented CAD/BIM handoffs between engineering teams and custom software developers.',
-    system: 'Defined computational design strategies, structured 3D Digital Twin data pipelines, and Agile development frameworks for proprietary parametric construction tools.',
-    output: 'Scalable cross-functional automation workflows accelerating 3D façade construction modeling and collaborative engineering execution.',
+    system: 'Defined computational design strategies, structured 3D Digital Twin data pipelines, and Agile development workflows for proprietary parametric construction tools.',
+    output: 'Cross-functional automation workflows accelerating 3D façade construction modeling and engineering execution.',
     stack: ['Python', 'Rhino / Grasshopper', 'Digital Twin Data', 'Agile PO', 'BIM Automation']
   },
   kula: {
@@ -21,8 +21,8 @@ const PROJECT_SPECS = {
     meta: 'SCHUECO INTERNATIONAL  |  BELGRADE  |  COMPUTATIONAL GEOMETRY',
     thesis: 'Automated Revit-to-Grasshopper coordinate interoperability and double-curved high-rise panelization rationalization.',
     problem: 'Double-curved tower geometry created thousands of non-planar façade panels exceeding manufacturing tolerances and breaking BIM coordination.',
-    system: 'Built bidirectional Revit–Grasshopper coordinate bridges paired with custom geometric measurement and planarization rationalization algorithms.',
-    output: 'Verified constructible panel geometry with automated deviation tracking directly feeding fabrication schedules.',
+    system: 'Built bidirectional Revit–Grasshopper coordinate links paired with custom geometric measurement and planarization rationalization algorithms.',
+    output: 'Verified constructible panel geometry with automated deviation tracking feeding directly into fabrication schedules.',
     stack: ['Rhino', 'Grasshopper', 'Revit', 'Python', 'Surface Rationalization']
   },
   cliphut: {
@@ -37,7 +37,7 @@ const PROJECT_SPECS = {
   },
   grid2: {
     eyebrow: '04 // MESH RESTRUCTURING & FABRICATION',
-    title: 'Grid 2 Shell System — Schueco Welcome Forum',
+    title: 'Grid 2 Shell System · Schueco Welcome Forum',
     meta: 'SCHUECO INTERNATIONAL  |  BIELEFELD  |  PYTHON & RHINO',
     thesis: 'Custom Python pipeline transforming unstructured free-form meshes into fabrication-ready façade profiles and cut schedules.',
     problem: 'Free-form grid-shell geometries require exact node orientations, profile alignments, and unique angle cuts that are error-prone to model manually.',
@@ -46,32 +46,32 @@ const PROJECT_SPECS = {
     stack: ['Python', 'Rhino', 'Grasshopper', 'Mesh Topology', 'Fabrication Automation']
   },
   terrarium: {
-    eyebrow: '05 // RETAKE/REUSE — WINTER PUBLIC SPACE & IOT TWIN',
-    title: 'Winter Garden — Terrarium',
+    eyebrow: '05 // RETAKE/REUSE · WINTER PUBLIC SPACE & IOT TWIN',
+    title: 'Winter Garden · Terrarium',
     meta: 'UMARTS / UMEÅ UNIVERSITY  |  DECEMBER 2022  |  COORDINATOR: MARIA LUNA NOBILE · LEAD: ALEJANDRO HAIEK COLL · TECH ADVISOR: TOMAS MENA',
-    thesis: 'Part of the UmArts Small Visionary Project "Retake/Reuse: experiments to reactivate public spaces", investigating how urban winter gardens generate regenerative social and ecological impact in Nordic cities through a full-scale responsive prototype and live O₂ Digital Twin.',
-    problem: 'Winter climates leave northern public courtyards underused while conventional architectural prototypes remain disconnected from real-time microclimatic and biological feedback.',
-    system: 'Installed as a pneumatic dome between Bildmuseet and Konsthögskolan (Umeå Arts Campus, Dec 3, 2022) with stepped Euro-pallet seating and micro-terrariums—paired with a live O₂ sensor-to-WebSocket pipeline streaming telemetry directly into Grasshopper (UMA + Circolo Scandinavo + Umeå Informatics UX Lab + Environmental Sciences).',
-    output: 'Exhibited at Umeå Arts Campus following a public roundtable at UMA, uniting participatory Nordic public space reactivation with closed-loop physical-to-digital environmental sensing.',
+    thesis: 'Part of the UmArts Small Visionary Project "Retake/Reuse: experiments to reactivate public spaces", investigating how urban winter gardens create social and ecological activity in Nordic cities through a full-scale prototype and live O₂ Digital Twin.',
+    problem: 'Winter climates leave northern public courtyards underused while architectural prototypes rarely connect to real-time microclimatic and biological telemetry.',
+    system: 'Installed as a pneumatic dome between Bildmuseet and Konsthögskolan (Umeå Arts Campus, Dec 3, 2022) with stepped Euro-pallet seating and micro-terrariums, connected to a live O₂ sensor-to-WebSocket pipeline streaming telemetry directly into Grasshopper (UMA + Circolo Scandinavo + Umeå Informatics UX Lab + Environmental Sciences).',
+    output: 'Exhibited at Umeå Arts Campus after a public roundtable at UMA, combining participatory Nordic public space reactivation with live physical-to-digital environmental sensing.',
     stack: ['UmArts / UMA', 'Participatory Public Space', 'O₂ IoT / WebSockets', 'Grasshopper Digital Twin', 'Pneumatic Prototype']
   },
   rematerializing: {
     eyebrow: '06 // CIRCULAR DIGITAL TWINS',
-    title: 'ReMaterializing Data — Circular Material Archives',
+    title: 'ReMaterializing Data · Circular Material Archives',
     meta: 'ÉCOLE SPÉCIALE D\'ARCHITECTURE  |  PARIS, NOV 2025  |  MASTER CLASS',
     thesis: 'Digitizing discarded building materials via 3D scanning into computational design assets for circular architecture.',
     problem: 'Reclaimed architectural materials are irregular and uncatalogued, preventing computational designers from integrating them into parametric assemblies.',
     system: 'Led a master-class pipeline converting 3D-scanned discarded matter into structured, queryable parametric assets for generative reuse.',
-    output: 'Reusable circular-design Digital Twin workflow bridging physical material recovery with algorithmic aggregation.',
+    output: 'Reusable circular-design Digital Twin workflow connecting physical material recovery with algorithmic aggregation.',
     stack: ['3D Scanning', 'Digital Twin', 'Circular Design', 'Grasshopper', 'Computational Assets']
   },
   liminal: {
     eyebrow: '07 // TRANSBORDER PAVILION & ECOLOGIES OF AFTERMATH',
-    title: 'Liminal Phantoms — North Pole (The Rebirth of a Landscape)',
+    title: 'Liminal Phantoms · North Pole (The Rebirth of a Landscape)',
     meta: '24TH TRIENNALE DI MILANO · INEQUALITIES (MAY 13 – NOV 9, 2025)  |  TRANSBORDER PAVILION / LABORATORY OF INTERSECTIONAL ECOLOGIES',
-    thesis: 'Installed inside the 24th Triennale di Milano ("North Pole — Liminal Phantoms: The rebirth of a landscape"): after the severe territorial violence of clearcutting, intricate pioneer species cooperate in chains of interrelations over scars where stones become islands of survival—sensorially performing ecologies of aftermath across meta-temporalities beyond anthropocentric perspectives and geopolitics.',
+    thesis: 'Installed inside the 24th Triennale di Milano ("North Pole: Liminal Phantoms: The rebirth of a landscape"): after clearcuts scar polar terrain, pioneer species colonize stones as islands of survival, tracing ecological recovery across deep timescales beyond political borders.',
     problem: 'Manmade clearcuts inflict abrupt ecological extermination across polar landscapes, while conventional representation separates borders and statistics from the non-anthropocentric temporalities through which injured ecosystems regenerate.',
-    system: 'Paired 3D-scanned rock and pioneer flora specimens with computational colonization and moisture-succession simulations, dual-projector wireframes, suspended 4-channel spatial audio, and mixed-reality XR avatars inside an ongoing negotiation of spatial boundaries.',
+    system: 'Paired 3D-scanned rock and pioneer flora specimens with computational colonization and moisture-succession simulations, dual-projector wireframes, suspended 4-channel spatial audio, and mixed-reality XR avatars.',
     output: 'International Transborder Pavilion exhibition designed by Alejandro Haiek Coll / Laboratory of Intersectional Ecologies (Umeå University School of Architecture), supported by Arctic Research Center, UmArts Research Center & Circolo Scandinavo, with Tomás Mena on the research team.',
     stack: ['Pioneer Succession', 'Islands of Survival', '3D Scanning', 'Behavioral Growth', 'Mixed Reality XR', 'Triennale Milano']
   },
@@ -79,46 +79,56 @@ const PROJECT_SPECS = {
     eyebrow: '07B // BIENNALE EXHIBITIONS & GIS FABRICATION',
     title: 'Trades of Cultural Capital',
     meta: 'CARACAS PAVILION // FAVARA & VENICE BIENNALE 2021  |  LAB.PRO.FAB',
-    thesis: 'Multi-scalar spatial narrative by Alejandro Haiek in collaboration with Luis Pimentel and Xenia Adjoubei (Computational Design: Tomás Mena)—linking Favara Countless Cities Biennial and the Venice Biennale Off-Site Pavilion.',
-    problem: 'Translating territorial GIS datasets, Tiuna el Fuerte grassroots urbanism, and cultural narratives into tactile architectural exhibition artifacts.',
+    thesis: 'Multi-scalar spatial exhibition by Alejandro Haiek in collaboration with Luis Pimentel and Xenia Adjoubei (Computational Design: Tomás Mena), linking Favara Countless Cities Biennial and the Venice Biennale Off-Site Pavilion.',
+    problem: 'Converting territorial GIS datasets, Tiuna el Fuerte grassroots urbanism, and cultural narratives into tactile architectural exhibition artifacts.',
     system: 'Combined multi-scalar GIS mesh reconstruction, algorithmic surface rationalization, CNC milling, and audio-visual exhibition storytelling.',
     output: 'Exhibited at the Favara Countless Cities Biennial and Venice Biennale of Architecture Off-Site Pavilion (2021).',
     stack: ['GIS Mesh Modeling', 'Rationalization', 'CNC Sculpting', 'Computational Design', 'Lab.Pro.Fab']
   },
   vilnius: {
-    eyebrow: '08 // FORM-FINDING & FEA SCULPTING',
-    title: 'Vilnius Concert Hall & Puercoespín',
-    meta: 'COMPETITION & KUZO COLLABORATION  |  DYNAMIC RELAXATION & FEA',
-    thesis: 'Dynamic Relaxation form-finding for mixed timber-metal acoustic envelopes paired with Karamba3D stress/displacement optimization.',
-    problem: 'Large-span cultural envelopes and architectural-scale sculptures require simultaneous acoustic, daylight, and structural stress balance.',
-    system: 'Implemented Dynamic Relaxation (DR) engines in Grasshopper alongside Karamba3D nodal displacement and stress heatmaps.',
-    output: 'Structurally validated shell geometries and sculptural scaling rules ready for engineering development.',
-    stack: ['Dynamic Relaxation', 'Karamba3D FEA', 'Grasshopper', 'Acoustic Envelopes']
+    eyebrow: '08 // FORM-FINDING & ACOUSTIC ENVELOPE',
+    title: 'Vilnius Concert Hall',
+    meta: 'COMPETITION · LITHUANIA  |  COLLABORATION: KHRISTIAN CEBALLOS, GUERIN&PEDROZA & ANDREINA BELFORT  |  ROOF–FAÇADE: TOMÁS MENA',
+    thesis: 'Proposal for the Vilnius Concert Hall competition (1,600- and 500-seat halls) shaping a mixed timber-and-metal acoustic envelope via Dynamic Relaxation algorithms to maximize natural light while minimizing footprint and energy consumption.',
+    problem: 'Large-span cultural envelopes require simultaneous structural efficiency, acoustic clarity, and daylight permeability across two auditorium scales.',
+    system: 'Implemented Dynamic Relaxation (DR) form-finding pipelines in Grasshopper to generate and rationalize a readable timber-metal roof-façade shell.',
+    output: 'Structurally rationalized competition envelope combining structural economy, daylight filtering, and spatial clarity.',
+    stack: ['Dynamic Relaxation', 'Grasshopper', 'Timber–Metal Shell', 'Acoustic Envelope']
+  },
+  puercoespin: {
+    eyebrow: 'THE ALT+ // ART + COMPUTATION & FEA SCALING',
+    title: 'Puercoespín · KuZo Architectural Scale Study',
+    meta: 'WITH KUZO (ZOLTAN KUNCKEL)  |  SERIE A-TIRAS (2015) → ARCHITECTURAL SCALE (2019–2020)  |  RHINO · GRASSHOPPER · KARAMBA3D',
+    thesis: 'Scaling Berlin-based Venezuelan-Hungarian-German artist Zoltan Kunckel’s (KuZo) waterjet-cut, hand-bent 1.5 mm stainless-steel sculpture (23 × 23.8 × 33 cm) into a ~2.58 × 1.51 m architectural display structure.',
+    problem: 'KuZo’s Serie A-tiras sculptures come from cold-bending nested cuts out of a single flat stainless-steel sheet; their tensioned equilibrium and structural stress behavior cannot be scaled 10× directly without algorithmic modeling and finite-element validation.',
+    system: 'Programmed a custom Rhino + Grasshopper morphogenesis algorithm approximating the artist’s sheet-strip bending technique from the flat triangular V-cut pattern, then analyzed the scaled shell in Karamba3D for nodal displacement (2.02 cm max) and material stress distribution.',
+    output: 'Full parametric reconstruction and Karamba3D FEA structural envelope connecting KuZo’s studio metalwork with constructible architectural-scale fabrication.',
+    stack: ['Rhino / Grasshopper', 'Karamba3D FEA', 'Algorithmic Morphogenesis', 'Sheet-Metal Bending', 'KuZo Collaboration']
   },
   ai_landscapes: {
     eyebrow: '09 // AI & DESIGN RESEARCH',
     title: 'Experimental Landscapes: AI & Future of Design',
     meta: 'UNIV. OF ARIZONA (APR 2025)  |  DIGITALFUTURES (JUL 2024)',
-    thesis: 'Investigating multi-agent systems and generative AI workflows spanning planetary urban intelligence to molecular material logic.',
-    problem: 'Emerging AI tools in architecture often remain disconnected from rigorous geometric, structural, and multi-scalar computational frameworks.',
+    thesis: 'Multi-agent systems and generative AI workflows spanning urban intelligence and material logic.',
+    problem: 'Emerging AI tools in architecture often stay disconnected from rigorous geometric, structural, and multi-scalar computational workflows.',
     system: 'Presented research lectures and international workshops combining agent-based modeling, generative AI, and architectural computation.',
     output: 'Guest Speaker at University of Arizona Urban Futures Symposium (2025) and Workshop Instructor at DigitalFUTURES International (2024).',
     stack: ['Generative AI', 'Multi-Agent Systems', 'Research', 'Computational Pedagogy']
   },
   sonic_object: {
     eyebrow: 'THE ALT+ // ART + COMPUTATION',
-    title: 'Ring of Sound — Berlin 01',
-    meta: 'THE ALT PLUS  |  WEARABLE SONIC MEMORY  |  CONCEPT OBJECT',
-    thesis: 'A wearable memory vessel that turns fleeting urban soundscapes into permanent form—allowing the acoustic atmosphere of a place and moment to stay physically with you, free of screens or notifications.',
-    problem: 'Moments tied to a place quickly fade, while everyday wearables reduce spatial presence to glowing displays and alerts instead of quiet tactile memory.',
-    system: 'Treats lived sound as sculptural weight: ambient acoustic signatures experienced on site accumulate as tension and contour, anchoring a personal memory onto the hand.',
-    output: 'An intimate wearable keepsake paired with its spatial soundscape—carrying the resonance and memory of a place long after the moment has passed.',
-    stack: ['Sonic Memory', 'Wearable Concept', 'Acoustic Presence', 'Tactile Keepsake', 'Art + Computation']
+    title: 'Ring of Sound · Berlin 01',
+    meta: 'THE ALT PLUS  |  WEARABLE SONIC OBJECT  |  PROTOTYPE SERIES',
+    thesis: 'A wearable object shaped from urban sound recordings, turning the acoustic character of a place in Berlin into a physical ring linked to its audio.',
+    problem: 'Urban soundscapes are ephemeral and hard to revisit without scrolling through phone recordings or screen-based archives.',
+    system: 'Maps field-recorded frequency channels onto a parametric SubD MultiPipe mesh in Grasshopper, producing a custom 3D-printed metal ring paired with an engraved QR audio link.',
+    output: '3D-printed SLA resin and titanium ring prototypes paired with playable spatial soundscapes via QR scan and a dual-viewport 3D/AR web visualizer.',
+    stack: ['Sonic Archive', 'Wearable Geometry', 'Grasshopper SubD', 'Titanium 3D Print', 'Art + Computation']
   },
   teaching: {
     eyebrow: 'THE ALT+ // INTERNATIONAL PEDAGOGY',
     title: 'Master Studios & Computational Teaching',
-    meta: 'UMEÅ UNIV. (2022—PRESENT)  |  IAAC BARCELONA  |  ESA PARIS',
+    meta: 'UMEÅ UNIV. (2022–PRESENT)  |  IAAC BARCELONA  |  ESA PARIS',
     thesis: 'Teaching collaborative computational workflows, data visualization, circular digital twins, and experimental design methodologies.',
     problem: 'Design education often separates computational scripting from material experimentation, ecology, and spatial storytelling.',
     system: 'Developed studio curricula and intensive master classes integrating Grasshopper, data visualization, 3D scanning, and collaborative workflows.',
@@ -127,9 +137,9 @@ const PROJECT_SPECS = {
   },
   tokyo_workshop: {
     eyebrow: 'THE ALT+ // WORKSHOP & SOUND TOPOLOGY',
-    title: 'City Intelligence Tokyo — Acoustic & Artifact Workshop',
+    title: 'City Intelligence Tokyo · Acoustic & Artifact Workshop',
     meta: 'TOKYO  |  URBAN ACOUSTIC TOPOLOGY & PARAMETRIC ARTIFACTS',
-    thesis: 'Translating urban field recordings and AI-synthesized Tokyo soundscapes into 3D acoustic topologies and digitally fabricated parametric ring artifacts.',
+    thesis: 'Converting urban field recordings and AI-synthesized Tokyo soundscapes into 3D acoustic topologies and digitally fabricated parametric ring artifacts.',
     problem: 'Urban soundscapes are ephemeral and rarely captured as spatial, tactile objects that connect acoustic sensing with physical craft.',
     system: 'Participants capture spatial audio streams (Ableton Push & AI synthesis), map acoustic nodes onto 3D urban terrain meshes, and generate parametric wearable artifacts viewable in a dual-viewport 3D/AR web visualizer.',
     output: 'Interactive Dual-Viewport 3D Acoustic & Ring Visualizer (ring-visualizer.html) paired with digitally fabricated physical ring artifacts.',
@@ -138,6 +148,7 @@ const PROJECT_SPECS = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  initFeaturedOverlay();
   initThemeToggle();
   initMobileMenu();
   initAdaptiveHero();
@@ -153,19 +164,68 @@ document.addEventListener('DOMContentLoaded', () => {
   initRingShowcase();
 });
 
-/* 1. ON/OFF Mode Toggle (Dark Computational ↔ Swiss High-Contrast Blueprint) */
+/* 0. Featured Ring Video Overlay on Page Load (alt-plus.html) */
+function initFeaturedOverlay() {
+  const overlay = document.getElementById('featuredOverlay');
+  if (!overlay) return;
+
+  const video = document.getElementById('featuredRingVideo');
+  const closeBtn = document.getElementById('closeFeaturedOverlay');
+
+  const closeOverlay = () => {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('has-featured-overlay');
+    if (video && typeof video.pause === 'function') video.pause();
+  };
+
+  const skipHashes = new Set(['#categories', '#practice', '#objects', '#architecture']);
+  if (skipHashes.has(window.location.hash)) {
+    closeOverlay();
+  } else {
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('has-featured-overlay');
+    if (video && typeof video.play === 'function') {
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {});
+      }
+    }
+  }
+
+  if (closeBtn) closeBtn.addEventListener('click', closeOverlay);
+
+  overlay.addEventListener('click', e => {
+    if (e.target === overlay) closeOverlay();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && overlay.classList.contains('is-open')) {
+      closeOverlay();
+    }
+  });
+}
+
+/* 1. Paper / Matte Charcoal Mode Toggle (and Light / Dark on Alt+) */
 function initThemeToggle() {
   const btn = document.getElementById('modeToggle');
   if (!btn) return;
+  const isAltPlus = Boolean(document.querySelector('.top-nav-brand'));
+  const labelFor = isToggled => (
+    isAltPlus
+      ? (isToggled ? 'MODE: LIGHT' : 'ON / OFF')
+      : (isToggled ? 'MODE: INK' : 'PAPER / INK')
+  );
   const saved = localStorage.getItem('tm_theme');
   if (saved === 'light') {
     document.body.classList.add('light-mode');
-    btn.textContent = 'MODE: LIGHT';
   }
+  btn.textContent = labelFor(document.body.classList.contains('light-mode'));
   btn.addEventListener('click', () => {
     const isLight = document.body.classList.toggle('light-mode');
     localStorage.setItem('tm_theme', isLight ? 'light' : 'dark');
-    btn.textContent = isLight ? 'MODE: LIGHT' : 'ON / OFF';
+    btn.textContent = labelFor(isLight);
   });
 }
 
@@ -220,7 +280,7 @@ function initCvDrawer() {
   });
 }
 
-/* 4. Split-Column Carousels (Mirrors TheNOTHINGShop's Dual Showcase Carousels) */
+/* 4. Split-Column Carousels */
 function initCarousels() {
   document.querySelectorAll('[data-carousel]').forEach(section => {
     const track = section.querySelector('.carousel-track');
@@ -251,7 +311,7 @@ function initCarousels() {
   });
 }
 
-/* 5. Project Spec Modal (Mirrors TheNOTHINGShop's Product Detail Spec View) */
+/* 5. Project Spec Modal */
 const RING_STORYBOARD = [
   {
     tab: '01',
@@ -474,7 +534,7 @@ function renderRingShowcase(container) {
 
       <div class="ring-process-col">
         <p class="ring-process-intro">
-          How an ephemeral moment becomes a wearable memory—select any chapter to jump directly to that part of the film.
+          From urban sound recording to 3D-printed ring. Select any chapter to jump to that part of the film.
         </p>
         <div class="ring-process-list" role="list">
           <button type="button" class="ring-step is-active" data-ring-seek="0" role="listitem">
@@ -484,11 +544,11 @@ function renderRingShowcase(container) {
             <div class="ring-step-copy">
               <div class="ring-step-head">
                 <span class="ring-step-num">[01] PRESENCE &amp; LISTENING</span>
-                <span class="ring-step-tc">00:00 — 00:15</span>
+                <span class="ring-step-tc">00:00 – 00:15</span>
               </div>
               <h3 class="ring-step-title">Listening to a Place</h3>
               <p class="ring-step-desc">
-                Everyday sonic atmospheres across Berlin—footsteps, street hum, distant trains—serve as the living raw material of the memory rather than visual documentation.
+                Everyday sounds across Berlin (footsteps, street hum, passing trains) serve as the raw input rather than visual documentation.
               </p>
               <span class="ring-step-specs">Atmosphere · Spatial Listening · Acoustic Signature</span>
             </div>
@@ -501,11 +561,11 @@ function renderRingShowcase(container) {
             <div class="ring-step-copy">
               <div class="ring-step-head">
                 <span class="ring-step-num">[02] INTIMATE SIGNAL</span>
-                <span class="ring-step-tc">00:15 — 00:20</span>
+                <span class="ring-step-tc">00:15 – 00:20</span>
               </div>
               <h3 class="ring-step-title">Curating the Memory</h3>
               <p class="ring-step-desc">
-                Multiple moments are gathered into a single acoustic signature, translating personal time spent in the city into one shared geometric intention.
+                Multiple recordings are combined into a single acoustic profile, organizing time spent in the city into one shared geometric input.
               </p>
               <span class="ring-step-specs">Personal Archive · Tactile Intention · Memory Seed</span>
             </div>
@@ -518,11 +578,11 @@ function renderRingShowcase(container) {
             <div class="ring-step-copy">
               <div class="ring-step-head">
                 <span class="ring-step-num">[03] ACOUSTIC FORM</span>
-                <span class="ring-step-tc">00:20 — 00:31</span>
+                <span class="ring-step-tc">00:20 – 00:31</span>
               </div>
               <h3 class="ring-step-title">Giving Sound Permanence</h3>
               <p class="ring-step-desc">
-                Invisible acoustic vibrations unfold into continuous spatial contours—allowing ephemeral time and sound to solidify into a form you can hold.
+                Acoustic frequencies drive continuous spatial contours, turning recorded sound into a wearable geometry.
               </p>
               <span class="ring-step-specs">Vibration → Form · Sensory Translation</span>
             </div>
@@ -535,13 +595,13 @@ function renderRingShowcase(container) {
             <div class="ring-step-copy">
               <div class="ring-step-head">
                 <span class="ring-step-num">[04] CARRIED EXPERIENCE</span>
-                <span class="ring-step-tc">00:31 — 00:41</span>
+                <span class="ring-step-tc">00:31 – 00:41</span>
               </div>
               <h3 class="ring-step-title">The Experience Stays With You</h3>
               <p class="ring-step-desc">
-                Worn back inside the city that shaped it, the object acts as a silent emotional anchor—carrying the sensory echo of that place into everyday life.
+                Worn back in the city where it was recorded, the ring ties a physical object directly to its site and sound.
               </p>
-              <span class="ring-step-specs">Emotional Anchor · Carried Memory · No Screens</span>
+              <span class="ring-step-specs">Site Link · Physical Object · QR Audio</span>
             </div>
           </button>
         </div>
@@ -551,7 +611,7 @@ function renderRingShowcase(container) {
     <div class="ring-gallery-section" id="ringGallerySection">
       <div class="ring-gallery-head">
         <span class="ring-gallery-kicker">PROCESS &amp; PHYSICAL PROTOTYPES</span>
-        <span class="ring-gallery-note">Signal architecture, computational solvers, SLA resin &amp; titanium 3D prints, and QR-linked audio retrieval — click any frame to enlarge</span>
+        <span class="ring-gallery-note">Signal architecture, computational solvers, SLA resin &amp; titanium 3D prints, and QR-linked audio retrieval. Click any frame to enlarge</span>
       </div>
 
       <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
@@ -563,43 +623,43 @@ function renderRingShowcase(container) {
       </div>
 
       <div class="ring-gallery-grid">
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-01-method.jpg" data-ring-cap="01 // METHOD ARCHITECTURE — Architectural ink-and-wash workflow: City Skyline Sound → Parametric Solver → Perforated Titanium Ring">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-01-method.jpg" data-ring-cap="01 // METHOD ARCHITECTURE: Architectural ink-and-wash workflow (City Skyline Sound → Parametric Solver → Perforated Titanium Ring)">
           <img src="assets/ring-of-sound/process-01-method.jpg" alt="Simplified hand-drawn architectural ink-and-wash diagram from city skyline and acoustic waves through Grasshopper planes and crimson mesh to titanium ring" loading="lazy">
           <span class="ring-gallery-cap">01 / Method Illustration</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-02-gh-wireframe.jpg" data-ring-cap="02 // GRASSHOPPER SOLVER &amp; MESH — Wave graph mappers (Frec01–Frec10) and node definition generating the triangulated ring mesh">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-02-gh-wireframe.jpg" data-ring-cap="02 // GRASSHOPPER SOLVER &amp; MESH: Wave graph mappers (Frec01–Frec10) and node definition generating the triangulated ring mesh">
           <img src="assets/ring-of-sound/process-02-gh-wireframe.jpg" alt="Grasshopper parametric node definition paired with triangulated red wireframe ring mesh" loading="lazy">
           <span class="ring-gallery-cap">02 / Grasshopper Mesh Solver</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-03-morphology.jpg" data-ring-cap="03 // 10-STAGE RING MORPHOLOGY — Harmonic frequency curves (Frec01–Frec10) driving progressive porous ring variations">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/process-03-morphology.jpg" data-ring-cap="03 // 10-STAGE RING MORPHOLOGY: Harmonic frequency curves (Frec01–Frec10) driving progressive porous ring variations">
           <img src="assets/ring-of-sound/process-03-morphology.jpg" alt="Ten Grasshopper frequency graph mappers above ten progressive parametric 3D ring morphology studies" loading="lazy">
           <span class="ring-gallery-cap">03 / Parametric Morphology</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-01-resin-hand.jpg" data-ring-cap="04 // TRANSLUCENT RESIN TEST — Early SLA 3D-printed 3-strand study checked for silhouette, bridge thickness & ergonomic wear">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-01-resin-hand.jpg" data-ring-cap="04 // TRANSLUCENT RESIN TEST: Early SLA 3D-printed 3-strand study checked for silhouette, bridge thickness & ergonomic wear">
           <img src="assets/ring-of-sound/proto-01-resin-hand.jpg" alt="Translucent 3D-printed SLA resin ring prototype held between fingers" loading="lazy">
           <span class="ring-gallery-cap">04 / Translucent SLA Study</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-02-resin-study-a.jpg" data-ring-cap="05 // APERTURE ITERATION A — Perforated crown geometry testing high-frequency void formation in clear resin">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-02-resin-study-a.jpg" data-ring-cap="05 // APERTURE ITERATION A: Perforated crown geometry testing high-frequency void formation in clear resin">
           <img src="assets/ring-of-sound/proto-02-resin-study-a.jpg" alt="Macro photo of translucent SLA resin crown prototype with organic acoustic apertures" loading="lazy">
           <span class="ring-gallery-cap">05 / Aperture Study A</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-03-resin-study-b.jpg" data-ring-cap="06 // STRAND ITERATION B — Three-track waveform ribs fused into a continuous wearable band">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-03-resin-study-b.jpg" data-ring-cap="06 // STRAND ITERATION B: Three-track waveform ribs fused into a continuous wearable band">
           <img src="assets/ring-of-sound/proto-03-resin-study-b.jpg" alt="Macro photo of 3-band undulating SLA resin ring iteration" loading="lazy">
           <span class="ring-gallery-cap">06 / Three-Band Study B</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-04-build-plate.jpg" data-ring-cap="07 // SLA RESIN PRINT ARRAY — Multi-seed SLA print batch pulled straight from the 3D printer build plate">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-04-build-plate.jpg" data-ring-cap="07 // SLA RESIN PRINT ARRAY: Multi-seed SLA print batch pulled straight from the 3D printer build plate">
           <img src="assets/ring-of-sound/proto-04-build-plate.jpg" alt="Multiple black SLA 3D-printed rings attached to printer build plate" loading="lazy">
           <span class="ring-gallery-cap">07 / SLA Build Plate Array</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-05-cast-metal.jpg" data-ring-cap="08 // TITANIUM METAL 3D PRINT — Finished titanium 3D-printed prototype validating surface texture, wall gauge & structural voids">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-05-cast-metal.jpg" data-ring-cap="08 // TITANIUM METAL 3D PRINT: Finished titanium 3D-printed prototype validating surface texture, wall gauge & structural voids">
           <img src="assets/ring-of-sound/proto-05-cast-metal.jpg" alt="Finished 3D-printed titanium metal ring prototype macro" loading="lazy">
           <span class="ring-gallery-cap">08 / Titanium 3D Print</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-06-qr-scan.jpg" data-ring-cap="09 // QR CODE TRAY SCAN — Reading the engraved QR card paired with each physical ring using a smartphone camera to recall its sound link">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-06-qr-scan.jpg" data-ring-cap="09 // QR CODE TRAY SCAN: Reading the engraved QR card paired with each physical ring using a smartphone camera to recall its sound link">
           <img src="assets/ring-of-sound/proto-06-qr-scan.jpg" alt="Smartphone camera scanning engraved QR card inside grey ring prototype tray" loading="lazy">
           <span class="ring-gallery-cap">09 / QR Code Scan</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-07-qr-playback.jpg" data-ring-cap="10 // WORN RING & AUDIO PLAYBACK — Scanned QR code launches the ring's paired sound/song player directly on the phone while wearing the titanium ring">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/ring-of-sound/proto-07-qr-playback.jpg" data-ring-cap="10 // WORN RING & AUDIO PLAYBACK: Scanned QR code launches the ring's paired sound/song player directly on the phone while wearing the titanium ring">
           <img src="assets/ring-of-sound/proto-07-qr-playback.jpg" alt="Wearing the 3D-printed titanium ring while opening and playing the paired track from the scanned QR code" loading="lazy">
           <span class="ring-gallery-cap">10 / Linked Audio Playback</span>
         </button>
@@ -643,6 +703,9 @@ function initProjectModal() {
       } else if (key === 'trades') {
         sbWrap.hidden = false;
         renderTradesShowcase(sbWrap);
+      } else if (key === 'puercoespin') {
+        sbWrap.hidden = false;
+        renderPuercoespinShowcase(sbWrap);
       } else if (key === 'tokyo_workshop') {
         sbWrap.hidden = false;
         renderStoryboard(sbWrap, 0);
@@ -801,8 +864,8 @@ function initParametricCanvas() {
         if (i < cols - 1) {
           const right = pts[j][i + 1];
           ctx.strokeStyle = p.stress > 0.45
-            ? (isLight ? 'rgba(217,72,0,0.65)' : 'rgba(255,85,0,0.65)')
-            : (isLight ? 'rgba(10,10,10,0.22)' : 'rgba(237,237,237,0.22)');
+            ? (isLight ? 'rgba(232,93,36,0.7)' : 'rgba(217,72,15,0.7)')
+            : (isLight ? 'rgba(244,241,234,0.22)' : 'rgba(26,25,23,0.22)');
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(right.x, right.y);
@@ -811,8 +874,8 @@ function initParametricCanvas() {
         if (j < rows - 1) {
           const down = pts[j + 1][i];
           ctx.strokeStyle = p.stress > 0.35
-            ? (isLight ? 'rgba(0,122,138,0.65)' : 'rgba(0,229,255,0.55)')
-            : (isLight ? 'rgba(10,10,10,0.18)' : 'rgba(237,237,237,0.16)');
+            ? (isLight ? 'rgba(244,241,234,0.55)' : 'rgba(26,25,23,0.55)')
+            : (isLight ? 'rgba(244,241,234,0.16)' : 'rgba(26,25,23,0.16)');
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(down.x, down.y);
@@ -826,8 +889,8 @@ function initParametricCanvas() {
       for (let i = 0; i < cols; i += 3) {
         const p = pts[j][i];
         ctx.fillStyle = p.stress > 0.4
-          ? (isLight ? '#d94800' : '#ff5500')
-          : (isLight ? '#007a8a' : '#00e5ff');
+          ? (isLight ? '#e85d24' : '#d9480f')
+          : (isLight ? '#f4f1ea' : '#1a1917');
         ctx.fillRect(p.x - 1.5, p.y - 1.5, 3, 3);
       }
     }
@@ -1113,13 +1176,13 @@ function renderTradesShowcase(container) {
   container.innerHTML = `
     <div class="ring-gallery-section lp-showcase-section">
       <div class="ring-gallery-head">
-        <span class="ring-gallery-kicker">EXHIBITION FILM — FAVARA &amp; VENICE BIENNALE 2021</span>
-        <span class="ring-gallery-note">Caracas Pavilion spatial narrative — Audio-visual: Alvaro Leon · Computational Design: Tomás Mena</span>
+        <span class="ring-gallery-kicker">EXHIBITION FILM · FAVARA &amp; VENICE BIENNALE 2021</span>
+        <span class="ring-gallery-note">Caracas Pavilion spatial exhibition · Audio-visual: Alvaro Leon · Computational Design: Tomás Mena</span>
       </div>
       <div class="trades-embed-wrap">
         <iframe
           src="https://www.youtube.com/embed/eYFBifVDTRo?rel=0"
-          title="Trades of Cultural Capital — Favara Countless Cities &amp; Venice Biennale 2021"
+          title="Trades of Cultural Capital · Favara Countless Cities &amp; Venice Biennale 2021"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin"
@@ -1137,7 +1200,7 @@ function renderTerrariumShowcase(container) {
     <div class="ring-gallery-section lp-showcase-section">
       <div class="ring-gallery-head">
         <span class="ring-gallery-kicker">LIVE O₂ SENSOR-TO-3D DIGITAL TWIN CAPTURE</span>
-        <span class="ring-gallery-note">WebSocket stream from Glitch server into Grasshopper driving live O₂ concentration feedback inside the 3D Rhino dome model — <a href="https://www.umarts.se/visionary_projects/the-winter-garden/" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official UmArts Project Page ↗</a></span>
+        <span class="ring-gallery-note">WebSocket stream from Glitch server into Grasshopper driving live O₂ concentration feedback inside the 3D Rhino dome model · <a href="https://www.umarts.se/visionary_projects/the-winter-garden/" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official UmArts Project Page ↗</a></span>
       </div>
 
       <div class="lp-videos-grid">
@@ -1145,19 +1208,19 @@ function renderTerrariumShowcase(container) {
           <video controls playsinline loop muted preload="metadata" poster="assets/winter-garden/wg-server-telemetry-poster.jpg">
             <source src="assets/winter-garden/wg-server-telemetry.mp4" type="video/mp4">
           </video>
-          <span class="ring-gallery-cap">01 / WebSocket Server (Glitch) → Grasshopper LISTENING Node — 00:26</span>
+          <span class="ring-gallery-cap">01 / WebSocket Server (Glitch) → Grasshopper LISTENING Node · 00:26</span>
         </div>
         <div class="lp-video-card lp-video-card--lightbg">
           <video controls playsinline loop muted preload="metadata" poster="assets/winter-garden/wg-o2-3d-twin-poster.jpg">
             <source src="assets/winter-garden/wg-o2-3d-twin.mp4" type="video/mp4">
           </video>
-          <span class="ring-gallery-cap">02 / Live O₂ Concentration (Field 1 &amp; 2) → 3D Dome Twin — 00:35</span>
+          <span class="ring-gallery-cap">02 / Live O₂ Concentration (Field 1 &amp; 2) → 3D Dome Twin · 00:35</span>
         </div>
       </div>
 
       <div class="ring-gallery-head lp-gallery-head">
         <span class="ring-gallery-kicker">SITE, FORM-FINDING, FABRICATION &amp; TELEMETRY ARCHIVE</span>
-        <span class="ring-gallery-note">Site context, Kangaroo dynamic relaxation, unrolled gore fabrication, Euro-pallet assembly &amp; O₂ sensor cloches — click any frame to enlarge</span>
+        <span class="ring-gallery-note">Site context, Kangaroo dynamic relaxation, unrolled gore fabrication, Euro-pallet assembly &amp; O₂ sensor cloches. Click any frame to enlarge</span>
       </div>
 
       <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
@@ -1169,49 +1232,120 @@ function renderTerrariumShowcase(container) {
       </div>
 
       <div class="ring-gallery-grid ring-gallery-grid--four">
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-01-aerial-dome.jpg" data-ring-cap="01 // ARTS CAMPUS SITE CONTEXT — Aerial photograph of the blue pneumatic Winter Garden dome installed in the courtyard between Bildmuseet and Umeå School of Architecture along the Umeälven river (Photo: Sven-Erik Hilberer)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-01-aerial-dome.jpg" data-ring-cap="01 // ARTS CAMPUS SITE CONTEXT: Aerial photograph of the blue pneumatic Winter Garden dome installed in the courtyard between Bildmuseet and Umeå School of Architecture along the Umeälven river (Photo: Sven-Erik Hilberer)">
           <img src="assets/winter-garden/wg-01-aerial-dome.jpg" alt="Aerial view of the blue inflatable Winter Garden dome between Bildmuseet and Umeå School of Architecture" loading="lazy">
           <span class="ring-gallery-cap">01 / Aerial Site View (Sven-Erik Hilberer)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-11-river-panorama.jpg" data-ring-cap="02 // RIVERFRONT PANORAMA — Wide view of Umeå Arts Campus reflected in the icy Umeälven river showing the translucent dome between Bildmuseet and UMA (Photo: Sven-Erik Hilberer)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-11-river-panorama.jpg" data-ring-cap="02 // RIVERFRONT PANORAMA: Wide view of Umeå Arts Campus reflected in the icy Umeälven river showing the translucent dome between Bildmuseet and UMA (Photo: Sven-Erik Hilberer)">
           <img src="assets/winter-garden/wg-11-river-panorama.jpg" alt="Riverside view of the inflated Winter Garden dome at Umeå Arts Campus" loading="lazy">
           <span class="ring-gallery-cap">02 / Riverfront Context (Sven-Erik Hilberer)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-02-winter-exterior.jpg" data-ring-cap="03 // PUBLIC ACTIVATION (DEC 3, 2022) — Visitors gathering in winter conditions outside the translucent inflatable pavilion on the Arts Campus courtyard (Photo: Alejandro Haiek)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-02-winter-exterior.jpg" data-ring-cap="03 // PUBLIC ACTIVATION (DEC 3, 2022): Visitors gathering in winter conditions outside the translucent inflatable pavilion on the Arts Campus courtyard (Photo: Alejandro Haiek)">
           <img src="assets/winter-garden/wg-02-winter-exterior.jpg" alt="Visitors gathered outside the translucent blue Winter Garden dome in snow at Umeå Arts Campus" loading="lazy">
           <span class="ring-gallery-cap">03 / Public Launch (Alejandro Haiek)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-03-golden-hour.jpg" data-ring-cap="04 // NORDIC WINTER MICROCLIMATE — Backlit frosted membrane glowing at low Arctic sun with visitor silhouettes inside the shared heated space (Photo: Rebecca Rudolph)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-03-golden-hour.jpg" data-ring-cap="04 // NORDIC WINTER MICROCLIMATE: Backlit frosted membrane glowing at low Arctic sun with visitor silhouettes inside the shared heated space (Photo: Rebecca Rudolph)">
           <img src="assets/winter-garden/wg-03-golden-hour.jpg" alt="Golden-hour silhouette view through the frosted Winter Garden dome membrane" loading="lazy">
           <span class="ring-gallery-cap">04 / Frosted Dome Light (Rebecca Rudolph)</span>
         </button>
-        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-07-dynamic-relaxation.gif" data-ring-cap="05 // DYNAMIC RELAXATION SIMULATION — Grasshopper + Kangaroo pneumatic inflation form-finding relaxing the flat radial pattern into the circular dome membrane">
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-07-dynamic-relaxation.gif" data-ring-cap="05 // DYNAMIC RELAXATION SIMULATION: Grasshopper + Kangaroo pneumatic inflation form-finding relaxing the flat radial pattern into the circular dome membrane">
           <img src="assets/winter-garden/wg-07-dynamic-relaxation.gif" alt="Animated Kangaroo dynamic relaxation form-finding simulation inflating the circular Winter Garden dome in Rhino and Grasshopper" loading="lazy">
           <span class="ring-gallery-cap">05 / Dynamic Relaxation (GIF)</span>
         </button>
-        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-05-section.jpg" data-ring-cap="06 // ARCHITECTURAL SECTION — Inflatable envelope, positive-pressure air blower, stacked Euro-pallet landscape &amp; micro-terrarium domes">
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-05-section.jpg" data-ring-cap="06 // ARCHITECTURAL SECTION: Inflatable envelope, positive-pressure air blower, stacked Euro-pallet landscape &amp; micro-terrarium domes">
           <img src="assets/winter-garden/wg-05-section.jpg" alt="Architectural cross-section drawing of people inhabiting stepped Euro-pallets inside the pneumatic dome" loading="lazy">
           <span class="ring-gallery-cap">06 / Dome Cross-Section</span>
         </button>
-        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-06-radial-plan.png" data-ring-cap="07 // RADIAL AMPHITHEATER PLAN — Concentric modular Euro-pallet assembly inside the circular dome footprint for public discussions and gatherings">
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/winter-garden/wg-06-radial-plan.png" data-ring-cap="07 // RADIAL AMPHITHEATER PLAN: Concentric modular Euro-pallet assembly inside the circular dome footprint for public discussions and gatherings">
           <img src="assets/winter-garden/wg-06-radial-plan.png" alt="Architectural plan diagram of radial modular Euro-pallet seating rings inside the dome" loading="lazy">
           <span class="ring-gallery-cap">07 / Radial Assembly Plan</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-08-fab-tools.jpg" data-ring-cap="08 // MEMBRANE FABRICATION KIT — Blue polyethylene film roll paired with a household heat-sealing iron, parchment paper, straightedges, scissors &amp; plotted pattern guides (Photo: Rebecca Rudolph)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-08-fab-tools.jpg" data-ring-cap="08 // MEMBRANE FABRICATION KIT: Blue polyethylene film roll paired with a household heat-sealing iron, parchment paper, straightedges, scissors &amp; plotted pattern guides (Photo: Rebecca Rudolph)">
           <img src="assets/winter-garden/wg-08-fab-tools.jpg" alt="Flat-lay of translucent blue polyethylene film, heat-sealing iron, baking paper, spirit level, and plotted cutting templates" loading="lazy">
           <span class="ring-gallery-cap">08 / Seam Welding Kit (Rebecca Rudolph)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-09-fab-templates.jpg" data-ring-cap="09 // FULL-SCALE GORE CUTTING — Aligning and cutting numbered full-scale gore templates (strips 3–6) across the UMA studio floor before heat-welding the seams (Photo: Alejandro Haiek)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-09-fab-templates.jpg" data-ring-cap="09 // FULL-SCALE GORE CUTTING: Aligning and cutting numbered full-scale gore templates (strips 3–6) across the UMA studio floor before heat-welding the seams (Photo: Alejandro Haiek)">
           <img src="assets/winter-garden/wg-09-fab-templates.jpg" alt="Team member kneeling on large numbered paper patterns to cut a long blue polyethylene gore strip" loading="lazy">
           <span class="ring-gallery-cap">09 / Full-Scale Patterning (Alejandro Haiek)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-10-interior-pallets.jpg" data-ring-cap="10 // INTERIOR ASSEMBLY &amp; NIGHT TEST — Radial Euro-pallet amphitheater assembled under the inflated envelope with glowing O₂ cloches and Bildmuseet behind">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-10-interior-pallets.jpg" data-ring-cap="10 // INTERIOR ASSEMBLY &amp; NIGHT TEST: Radial Euro-pallet amphitheater assembled under the inflated envelope with glowing O₂ cloches and Bildmuseet behind">
           <img src="assets/winter-garden/wg-10-interior-pallets.jpg" alt="Night interior view inside the inflated Winter Garden dome showing stepped wooden pallets and glowing blue terrarium cloches" loading="lazy">
           <span class="ring-gallery-cap">10 / Interior Assembly &amp; Pallets</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" data-ring-cap="11 // LIVE O₂ TELEMETRY PROTOTYPE — Glass-cloche terrarium instrumented with an Oxygen Sensor Pro and LED indicators streaming real-time ecological data via WebSocket into Grasshopper (Photo: Rebecca Rudolph)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" data-ring-cap="11 // LIVE O₂ TELEMETRY PROTOTYPE: Glass-cloche terrarium instrumented with an Oxygen Sensor Pro and LED indicators streaming real-time ecological data via WebSocket into Grasshopper (Photo: Rebecca Rudolph)">
           <img src="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" alt="Glass cloche terrarium with wired Oxygen Sensor Pro electronics glowing inside the dome" loading="lazy">
           <span class="ring-gallery-cap">11 / O₂ Sensor Cloche (Rebecca Rudolph)</span>
+        </button>
+      </div>
+    </div>
+  `;
+  initGalleryViewer();
+}
+
+function renderPuercoespinShowcase(container) {
+  container.innerHTML = `
+    <div class="ring-gallery-section lp-showcase-section">
+      <div class="ring-gallery-head">
+        <span class="ring-gallery-kicker">SCULPTURE, MORPHOGENESIS &amp; KARAMBA3D FEA ARCHIVE</span>
+        <span class="ring-gallery-note">Original KuZo stainless-steel sculpture (Serie A-tiras, 2015), Rhino/Grasshopper bending reconstruction &amp; Karamba3D FEA scaling. Click any frame to enlarge</span>
+      </div>
+
+      <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
+        <div class="ring-gallery-feature-bar">
+          <span class="ring-gallery-feature-caption" id="ringGalleryFeatureCaption"></span>
+          <button type="button" class="ring-gallery-feature-close" id="ringGalleryFeatureClose" aria-label="Close enlarged view">×</button>
+        </div>
+        <img id="ringGalleryFeatureImg" src="" alt="">
+      </div>
+
+      <div class="ring-gallery-grid ring-gallery-grid--four">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/puercoespin/pk-01-steel-front.jpg" data-ring-cap="01 // ORIGINAL SCULPTURE · FRONT VIEW: KuZo (Zoltan Kunckel), Puercoespín (Serie A-tiras, 2015), 1.5 mm waterjet-cut &amp; hand-bent stainless steel, 23 × 23.8 × 33 cm">
+          <img src="assets/puercoespin/pk-01-steel-front.jpg" alt="Symmetrical front view of Puercoespín stainless steel sculpture by KuZo" loading="lazy">
+          <span class="ring-gallery-cap">01 / Steel Front View</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/puercoespin/pk-02-steel-perspective.jpg" data-ring-cap="02 // RADIAL RIB SWEEP: 3/4 view of the cantilevered stainless-steel strips curling out of a single triangular sheet without a separate base">
+          <img src="assets/puercoespin/pk-02-steel-perspective.jpg" alt="Three-quarter view of curved stainless steel ribs in KuZo Puercoespín sculpture" loading="lazy">
+          <span class="ring-gallery-cap">02 / 3/4 Rib Perspective</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/puercoespin/pk-03-steel-interior.jpg" data-ring-cap="03 // NESTED V-CUT SHEET: Close-up showing the concentric triangular waterjet cuts and specular reflections along the folded metal">
+          <img src="assets/puercoespin/pk-03-steel-interior.jpg" alt="Diagonal view revealing nested triangular cuts in polished stainless steel" loading="lazy">
+          <span class="ring-gallery-cap">03 / Nested V-Cut Sheet</span>
+        </button>
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/puercoespin/pk-04-steel-profile.jpg" data-ring-cap="04 // SIDE PROFILE: Continuous structural tension across the thin steel spine where flat base meets arched ribbons">
+          <img src="assets/puercoespin/pk-04-steel-profile.jpg" alt="Side profile of Puercoespín showing arched stainless steel ribbons" loading="lazy">
+          <span class="ring-gallery-cap">04 / Side Profile</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-05-cut-pattern.jpg" data-ring-cap="05 // 2D CUT GEOMETRY: Nested triangular strip pattern digitized as the flat initial state for the Rhino/Grasshopper solver">
+          <img src="assets/puercoespin/pk-05-cut-pattern.jpg" alt="Red 2D nested triangular V-cut pattern diagram" loading="lazy">
+          <span class="ring-gallery-cap">05 / 2D Cut Pattern</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-06-frame-field.jpg" data-ring-cap="06 // SURFACE FRAME FIELD: Discretized directional frames over the target double-curved shell guiding strip orientation">
+          <img src="assets/puercoespin/pk-06-frame-field.jpg" alt="Parametric green local frame field mapped above the red triangular cut pattern" loading="lazy">
+          <span class="ring-gallery-cap">06 / Surface Frame Field</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-07-strip-curvature.jpg" data-ring-cap="07 // STRIP CURVATURE MAPPING: Mapping bent ribbon surfaces from nested triangular cuts onto the spatial envelope">
+          <img src="assets/puercoespin/pk-07-strip-curvature.jpg" alt="Shaded green curved strip surfaces rising from the flat triangular cut pattern" loading="lazy">
+          <span class="ring-gallery-cap">07 / Curvature Mapping</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-08-morph-unfold.jpg" data-ring-cap="08 // ALGORITHMIC MORPHOGENESIS: Grasshopper bending sequence unfolding individual strips from the flat cut plate">
+          <img src="assets/puercoespin/pk-08-morph-unfold.jpg" alt="White parametric ribbons unfolding from the red triangular cut footprint" loading="lazy">
+          <span class="ring-gallery-cap">08 / Strip Morphogenesis</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-09-arch-rear.jpg" data-ring-cap="09 // ARCHITECTURAL REAR VIEW: Full reconstructed 3D display shell above the triangular cut footprint">
+          <img src="assets/puercoespin/pk-09-arch-rear.jpg" alt="Architectural-scale rear perspective render of Puercoespín over red cut lines" loading="lazy">
+          <span class="ring-gallery-cap">09 / Architectural Rear View</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-10-arch-front.jpg" data-ring-cap="10 // ARCHITECTURAL FRONT ELEVATION: Shaded frontal view of the scaled pavilion-proportion shell">
+          <img src="assets/puercoespin/pk-10-arch-front.jpg" alt="White architectural front elevation render of scaled Puercoespín" loading="lazy">
+          <span class="ring-gallery-cap">10 / Architectural Front View</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-11-scale-envelope.jpg" data-ring-cap="11 // ARCHITECTURAL SCALING (2.58 × 1.51 m): Bounding-volume calibration scaling the 33 cm sculpture to human-scale architectural display proportions">
+          <img src="assets/puercoespin/pk-11-scale-envelope.jpg" alt="Green bounding box showing 2.5767 by 1.5118 meter architectural scale envelope" loading="lazy">
+          <span class="ring-gallery-cap">11 / Scaled Envelope (2.58 m)</span>
+        </button>
+        <button type="button" class="ring-gallery-item ring-gallery-item--drawing" data-ring-img="assets/puercoespin/pk-12-fea-displacement.jpg" data-ring-cap="12 // KARAMBA3D FEA DISPLACEMENT: Grasshopper finite-element displacement heatmap and 2.022 cm max displacement readout">
+          <img src="assets/puercoespin/pk-12-fea-displacement.jpg" alt="Rhino and Grasshopper Karamba3D FEA displacement heatmap with 2.022477 cm readout" loading="lazy">
+          <span class="ring-gallery-cap">12 / Karamba3D FEA (2.02 cm)</span>
         </button>
       </div>
     </div>
@@ -1224,26 +1358,26 @@ function renderLiminalShowcase(container) {
     <div class="ring-gallery-section lp-showcase-section">
       <div class="ring-gallery-head">
         <span class="ring-gallery-kicker">COMPUTATIONAL GROWTH SIMULATIONS</span>
-        <span class="ring-gallery-note">Algorithmic pioneer-species colonization on stone ("islands of survival") — <a href="https://triennale.org/en/events/north-pole" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official Triennale Milano Page ↗</a></span>
+        <span class="ring-gallery-note">Algorithmic pioneer-species colonization on stone ("islands of survival") · <a href="https://triennale.org/en/events/north-pole" target="_blank" rel="noopener noreferrer" class="archive-link" style="display: inline; margin: 0; font-size: inherit;">Official Triennale Milano Page ↗</a></span>
       </div>
       <div class="lp-videos-grid">
         <div class="lp-video-card">
           <video controls playsinline loop muted preload="metadata" poster="assets/liminal-phantoms/lp-growth-poster.jpg">
             <source src="assets/liminal-phantoms/liminal-growth.mp4" type="video/mp4">
           </video>
-          <span class="ring-gallery-cap">01 / Tendril Regeneration Loop — 00:09 @ 30 fps</span>
+          <span class="ring-gallery-cap">01 / Tendril Regeneration Loop · 00:09 @ 30 fps</span>
         </div>
         <div class="lp-video-card">
           <video controls playsinline loop muted preload="metadata" poster="assets/liminal-phantoms/lp-sprouts-poster.jpg">
             <source src="assets/liminal-phantoms/liminal-sprouts.mp4" type="video/mp4">
           </video>
-          <span class="ring-gallery-cap">02 / Multi-Seed Sprout Field — 00:08 @ 30 fps</span>
+          <span class="ring-gallery-cap">02 / Multi-Seed Sprout Field · 00:08 @ 30 fps</span>
         </div>
       </div>
 
       <div class="ring-gallery-head lp-gallery-head">
         <span class="ring-gallery-kicker">EXHIBITION ARCHIVE &amp; DOCUMENTATION</span>
-        <span class="ring-gallery-note">Installation drawings, 3D-scanned digital avatars, organism-on-stone colonization studies &amp; Triennale XR views — click any frame to enlarge</span>
+        <span class="ring-gallery-note">Installation drawings, 3D-scanned digital avatars, organism-on-stone colonization studies &amp; Triennale XR views. Click any frame to enlarge</span>
       </div>
 
       <div class="ring-gallery-feature" id="ringGalleryFeature" hidden>
@@ -1255,59 +1389,59 @@ function renderLiminalShowcase(container) {
       </div>
 
       <div class="ring-gallery-grid ring-gallery-grid--four">
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-01-drawing-a03.jpg" data-ring-cap="01 // EXHIBITION DRAWING A.03 — North Pole Transborder Pavilion spatial overhead rig, XR glasses, 4-speaker array & floor topography">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-01-drawing-a03.jpg" data-ring-cap="01 // EXHIBITION DRAWING A.03: North Pole Transborder Pavilion spatial overhead rig, XR glasses, 4-speaker array & floor topography">
           <img src="assets/liminal-phantoms/lp-01-drawing-a03.jpg" alt="Architectural axonometric and technical plan A.03 for Liminal Phantoms" loading="lazy">
           <span class="ring-gallery-cap">01 / Drawing A.03</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-02-avatar-scan.gif" data-ring-cap="02 // 3D-SCANNED DIGITAL AVATAR — Rotating photogrammetry rock & lichen fragment (#thephantoms #digitalavatars)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-02-avatar-scan.gif" data-ring-cap="02 // 3D-SCANNED DIGITAL AVATAR: Rotating photogrammetry rock & lichen fragment (#thephantoms #digitalavatars)">
           <img src="assets/liminal-phantoms/lp-02-avatar-scan.gif" alt="Animated 3D-scanned rock and lichen fragment" loading="lazy">
           <span class="ring-gallery-cap">02 / Digital Avatar Scan</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" data-ring-cap="03 // MONOLITH STUDY (MONO) — Wireframe spatial projection & gallery visitors wearing mixed-reality headsets">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" data-ring-cap="03 // MONOLITH STUDY (MONO): Wireframe spatial projection & gallery visitors wearing mixed-reality headsets">
           <img src="assets/liminal-phantoms/lp-03-gallery-monolith-bw.jpg" alt="Monochrome gallery render of vegetated rock monolith and XR headset visitors" loading="lazy">
           <span class="ring-gallery-cap">03 / Monolith Frame (B&amp;W)</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" data-ring-cap="04 // EXHIBITION PAVILION — Vegetated rock monolith enclosed in luminous projection grid with gallery visitors">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" data-ring-cap="04 // EXHIBITION PAVILION: Vegetated rock monolith enclosed in luminous projection grid with gallery visitors">
           <img src="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" alt="Color render of Triennale Milano exhibition monolith with flora and XR headset visitors" loading="lazy">
           <span class="ring-gallery-cap">04 / Triennale XR Pavilion</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" data-ring-cap="05 // TRIENNALE CATALOGUE — 'Fantasmi Liminali — La Rinascita di un Paesaggio' publication spread & biological specimen preparation">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" data-ring-cap="05 // TRIENNALE CATALOGUE: 'Fantasmi Liminali: La Rinascita di un Paesaggio' publication spread & biological specimen preparation">
           <img src="assets/liminal-phantoms/lp-05-catalogue-spread.jpg" alt="Triennale Milano exhibition catalogue spread for Fantasmi Liminali" loading="lazy">
           <span class="ring-gallery-cap">05 / Exhibition Catalogue</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-06-behavioral-avatar.gif" data-ring-cap="06 // BEHAVIORAL BIO-SCULPTURE — 3D scan & simulated blue particle array exploring epigenetic territory & parametric life">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-06-behavioral-avatar.gif" data-ring-cap="06 // BEHAVIORAL BIO-SCULPTURE: 3D scan & simulated blue particle array exploring epigenetic territory & parametric life">
           <img src="assets/liminal-phantoms/lp-06-behavioral-avatar.gif" alt="Animated 3D-scanned mound specimen with simulated blue point cloud" loading="lazy">
           <span class="ring-gallery-cap">06 / Behavioral Modeling</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-07-vr-visitor.jpg" data-ring-cap="07 // EMBODIED XR WALKTHROUGH — Visitor wearing XR headset following floor topography contour markings in Milano gallery">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-07-vr-visitor.jpg" data-ring-cap="07 // EMBODIED XR WALKTHROUGH: Visitor wearing XR headset following floor topography contour markings in Milano gallery">
           <img src="assets/liminal-phantoms/lp-07-vr-visitor.jpg" alt="Monochrome photo of exhibition visitor wearing XR headset walking along floor contour lines" loading="lazy">
           <span class="ring-gallery-cap">07 / XR Gallery Visitor</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-08-bio-texture.jpg" data-ring-cap="08 // ECOLOGICAL AVATAR MACRO — Dense lichen & moss 3D micro-topography exhibited at 24th Triennale Milano #inequalities">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-08-bio-texture.jpg" data-ring-cap="08 // ECOLOGICAL AVATAR MACRO: Dense lichen & moss 3D micro-topography exhibited at 24th Triennale Milano #inequalities">
           <img src="assets/liminal-phantoms/lp-08-bio-texture.jpg" alt="Macro monochrome image of 3D-scanned lichen and moss ecological avatar" loading="lazy">
           <span class="ring-gallery-cap">08 / Bio-Avatar Macro</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-09-unrolled-simulation.jpg" data-ring-cap="09 // UV STONE UNROLL & SUCCESSION STUDY — Isometric 3D mesh unwrapped into animated moss, lichen & fungal texture planes">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-09-unrolled-simulation.jpg" data-ring-cap="09 // UV STONE UNROLL & SUCCESSION STUDY: Isometric 3D mesh unwrapped into animated moss, lichen & fungal texture planes">
           <img src="assets/liminal-phantoms/lp-09-unrolled-simulation.jpg" alt="Isometric stone monolith UV unrolling diagram and ecological succession sketch" loading="lazy">
           <span class="ring-gallery-cap">09 / UV Unroll &amp; Sketch</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" data-ring-cap="10 // SIX-STAGE MONOLITH COLONIZATION — Progressive stone organism simulation from wireframe grid & moisture pathways to pioneer lichen & moss">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" data-ring-cap="10 // SIX-STAGE MONOLITH COLONIZATION: Progressive stone organism simulation from wireframe grid & moisture pathways to pioneer lichen & moss">
           <img src="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" alt="Six progressive stages of bio-organism colonization simulated across the monolith stone" loading="lazy">
           <span class="ring-gallery-cap">10 / Stone Colonization</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-11-ecology-succession.jpg" data-ring-cap="11 // MOISTURE & ROOT SUCCESSION TIMELINE — Timed hydration, pioneer flora trajectories & deep botanical root diagrams (0:10 to 1:20)">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-11-ecology-succession.jpg" data-ring-cap="11 // MOISTURE & ROOT SUCCESSION TIMELINE: Timed hydration, pioneer flora trajectories & deep botanical root diagrams (0:10 to 1:20)">
           <img src="assets/liminal-phantoms/lp-11-ecology-succession.jpg" alt="Timestamped ecological succession simulation over stone monolith with root diagrams" loading="lazy">
           <span class="ring-gallery-cap">11 / Succession Timeline</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" data-ring-cap="12 // GRASSHOPPER GROWTH VECTORS — Procedural green branching tendrils and sprout tip nodes mapped over unrolled rock photogrammetry">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" data-ring-cap="12 // GRASSHOPPER GROWTH VECTORS: Procedural green branching tendrils and sprout tip nodes mapped over unrolled rock photogrammetry">
           <img src="assets/liminal-phantoms/lp-12-unrolled-branching.jpg" alt="Computational green branching organism network and red tip nodes over unrolled rock surface" loading="lazy">
           <span class="ring-gallery-cap">12 / Growth Vector Map</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-13-monolith-growth-01.gif" data-ring-cap="13 // MONOLITH BASE COLONIZATION — Rhino wireframe simulation of pioneer flora growth spreading across the lower monolith">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-13-monolith-growth-01.gif" data-ring-cap="13 // MONOLITH BASE COLONIZATION: Rhino wireframe simulation of pioneer flora growth spreading across the lower monolith">
           <img src="assets/liminal-phantoms/lp-13-monolith-growth-01.gif" alt="Animated wireframe monolith showing base pioneer flora colonization" loading="lazy">
           <span class="ring-gallery-cap">13 / Monolith Base Growth</span>
         </button>
-        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-14-monolith-growth-02.gif" data-ring-cap="14 // MONOLITH CROWN GROWTH — Rhino wireframe simulation of upward branching colonization at the monolith apex">
+        <button type="button" class="ring-gallery-item" data-ring-img="assets/liminal-phantoms/lp-14-monolith-growth-02.gif" data-ring-cap="14 // MONOLITH CROWN GROWTH: Rhino wireframe simulation of upward branching colonization at the monolith apex">
           <img src="assets/liminal-phantoms/lp-14-monolith-growth-02.gif" alt="Animated wireframe monolith showing crown pioneer flora colonization" loading="lazy">
           <span class="ring-gallery-cap">14 / Monolith Crown Growth</span>
         </button>
