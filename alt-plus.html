@@ -8,7 +8,11 @@
   <meta name="description"
     content="The Alt Plus: independent design-research and artistic studio working across architecture, sound, digital fabrication, exhibitions, and teaching.">
   <link rel="icon" type="image/svg+xml" href="assets/alt-plus-favicon.svg">
-  <link rel="stylesheet" href="alt-plus.css?v=20261214e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap">
+  <link rel="stylesheet" href="tokens.css?v=20261214g">
+  <link rel="stylesheet" href="alt-plus.css?v=20261214h">
 </head>
 
 <body class="has-featured-overlay">
@@ -36,7 +40,7 @@
       <a href="#objects">Objects &amp; Art</a>
       <a href="#architecture">Architecture &amp; Teaching</a>
       <a href="mailto:tomasmena@gmail.com">Email ↗</a>
-      <a href="index.html" class="bridge-link">Powered by Tomás Mena ↗</a>
+      <a href="index.html" class="bridge-link">Tomás Mena ↗</a>
     </div>
   </nav>
 
@@ -85,45 +89,32 @@
 
         <div class="section-body">
           <div class="about-grid">
-            <aside class="about-rail" aria-hidden="true">
-              <span>MANIFESTO</span>
-              <i>/</i>
-              <span>BERLIN 52.5200° N</span>
-              <i>/</i>
-              <span class="about-rail-accent">THE ALT+</span>
-            </aside>
-
             <div class="about-stage">
-              <div class="about-liner-head">
-                <span>DOC // MANIFESTO.01</span>
-                <span class="about-liner-tag">SYSTEMS → OBJECTS</span>
-              </div>
-
               <p class="about-lead">
                 Systems across architecture, art, media, <em>and</em> technology, building physical objects from computation, data, and digital fabrication.
               </p>
 
               <div class="about-liner-body">
-                <div class="about-annotations" aria-label="Technical index annotations">
+                <div class="about-annotations" aria-label="Practice index">
                   <div class="about-note">
-                    <span class="about-note-id">[01]</span>
+                    <span class="about-note-id">01</span>
                     <div>
-                      <span class="about-note-key">MULTIDISCIPLINARY</span>
+                      <span class="about-note-key">Disciplines</span>
                       <span class="about-note-val">Architecture, design, art, research, media, technology &amp; education</span>
                     </div>
                   </div>
                   <div class="about-note">
-                    <span class="about-note-id">[02]</span>
+                    <span class="about-note-id">02</span>
                     <div>
-                      <span class="about-note-key">GENERATIVE SYSTEMS</span>
+                      <span class="about-note-key">Method</span>
                       <span class="about-note-val">Data-driven geometry, computation &amp; material output</span>
                     </div>
                   </div>
                   <div class="about-note">
-                    <span class="about-note-id">[03]</span>
+                    <span class="about-note-id">03</span>
                     <div>
-                      <span class="about-note-key">SCALES &amp; PEDAGOGY</span>
-                      <span class="about-note-val">Wearables, installations, architecture, planetary research &amp; teaching</span>
+                      <span class="about-note-key">Scales</span>
+                      <span class="about-note-val">Wearables, installations, architecture, territorial research &amp; teaching</span>
                     </div>
                   </div>
                 </div>
@@ -131,15 +122,13 @@
                 <div class="about-copy">
                   <p>
                     <strong>The Alt Plus</strong> is an independent studio working across architecture, design, art,
-                    research, media, technology, and education<sup class="note-ref">[01]</sup>. The practice builds
-                    systems that connect these fields into physical objects and spaces, each tied directly to its
-                    underlying data and fabrication logic<sup class="note-ref">[02]</sup>.
+                    research, media, technology, and education. The practice builds systems that connect these fields
+                    into physical objects and spaces, each tied directly to its underlying data and fabrication logic.
                   </p>
                   <p>
-                    Using computation, <strong>digital fabrication</strong>, and <strong>teaching</strong><sup
-                      class="note-ref">[03]</sup>, the work spans sonic wearables, sculptural installations, acoustic
-                    architecture, 3D-scanned circular material archives, territorial research, and master-level studios
-                    and workshops across Europe and the United States.
+                    Using computation, <strong>digital fabrication</strong>, and <strong>teaching</strong>, the work
+                    spans sonic wearables, sculptural installations, acoustic architecture, 3D-scanned circular material
+                    archives, territorial research, and master-level studios and workshops across Europe and the United States.
                   </p>
                 </div>
               </div>
@@ -187,20 +176,6 @@
                 <p class="ring-inline-summary">
                   A wearable object shaped from urban sound recordings, turning the acoustic character of a place in Berlin into a 3D-printed titanium ring linked to its audio track.
                 </p>
-                <div class="ring-inline-strip" aria-label="Process and physical prototype studies">
-                  <button type="button" class="ring-inline-thumb" data-inspect="sonic_object" aria-label="Inspect Grasshopper solver and wireframe ring mesh">
-                    <img src="assets/ring-of-sound/process-02-gh-wireframe.jpg" alt="Grasshopper parametric node definition paired with triangulated wireframe ring mesh" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="sonic_object" aria-label="Inspect 3D-printed titanium prototype">
-                    <img src="assets/ring-of-sound/proto-05-cast-metal.jpg" alt="Finished 3D-printed titanium metal ring prototype study" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="sonic_object" aria-label="Inspect QR code scan interaction">
-                    <img src="assets/ring-of-sound/proto-06-qr-scan.jpg" alt="Smartphone scanning engraved QR card paired with ring tray prototype" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="sonic_object" aria-label="Inspect QR audio playback while wearing titanium ring">
-                    <img src="assets/ring-of-sound/proto-07-qr-playback.jpg" alt="Wearing titanium ring while opening linked song player from scanned QR code" loading="lazy">
-                  </button>
-                </div>
                 <div class="entry-preview-actions">
                   <button type="button" class="entry-open-btn" data-inspect="sonic_object">Open Concept &amp; Film ↗</button>
                   <a href="ring-visualizer.html" class="entry-open-btn">3D Visualizer ↗</a>
@@ -222,22 +197,8 @@
                   <img src="assets/puercoespin/pk-01-steel-front.jpg" alt="Puercoespín stainless steel sculpture by KuZo: symmetrical front view of bent triangular sheet ribbons" loading="lazy">
                 </div>
                 <p class="ring-inline-summary">
-                  Collaboration with Berlin-based artist Zoltan Kunckel (KuZo): custom Rhino/Grasshopper morphogenesis and Karamba3D structural FEA scaling his waterjet-cut <em>Serie A-tiras</em> stainless-steel sculpture (23 × 23.8 × 33 cm) into a ~2.58 × 1.51 m architectural display object.
+                  Collaboration with Berlin-based artist Zoltan Kunckel (KuZo): custom Rhino/Grasshopper morphogenesis and Karamba3D structural FEA scaling his waterjet-cut <em>Serie A-tiras</em> stainless-steel sculpture into a 2.58 × 1.51 m architectural display object.
                 </p>
-                <div class="ring-inline-strip" aria-label="Puercoespín steel sculpture, algorithmic morphogenesis, architectural scale, and Karamba3D FEA">
-                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect 3/4 view of KuZo stainless steel sculpture">
-                    <img src="assets/puercoespin/pk-02-steel-perspective.jpg" alt="Three-quarter perspective of curved stainless steel ribs in KuZo Puercoespín sculpture" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect Grasshopper algorithmic strip unfolding simulation">
-                    <img src="assets/puercoespin/pk-08-morph-unfold.jpg" alt="Parametric ribbons unfolding from flat triangular V-cut pattern in Grasshopper" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect architectural-scale front elevation render">
-                    <img src="assets/puercoespin/pk-10-arch-front.jpg" alt="Architectural-scale front elevation render of scaled Puercoespín shell" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="puercoespin" aria-label="Inspect Karamba3D FEA displacement analysis">
-                    <img src="assets/puercoespin/pk-12-fea-displacement.jpg" alt="Karamba3D FEA displacement heatmap and 2.02 cm nodal readout in Grasshopper" loading="lazy">
-                  </button>
-                </div>
                 <div class="entry-preview-actions">
                   <button type="button" class="entry-open-btn" data-inspect="puercoespin">Open Sculpture &amp; FEA Archive ↗</button>
                 </div>
@@ -265,22 +226,8 @@
                   </video>
                 </div>
                 <p class="ring-inline-summary">
-                  <em>North Pole: The rebirth of a landscape</em> (24th Triennale di Milano, <em>#inequalities</em>): after clearcuts scar polar terrain, pioneer species colonize stones as islands of survival, tracing ecological recovery across deep timescales beyond political borders.
+                  <em>North Pole: The rebirth of a landscape</em> (24th Triennale di Milano, <em>#inequalities</em>): pioneer species colonizing stone monoliths as islands of survival beyond political borders.
                 </p>
-                <div class="ring-inline-strip" aria-label="Exhibition drawings, motion studies, and documentation">
-                  <button type="button" class="ring-inline-thumb" data-inspect="liminal" aria-label="Inspect architectural drawing A.03">
-                    <img src="assets/liminal-phantoms/lp-01-drawing-a03.jpg" alt="Architectural installation drawing A.03 for Liminal Phantoms" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="liminal" aria-label="Inspect six-stage organism colonization on stone">
-                    <img src="assets/liminal-phantoms/lp-10-colonization-sequence.jpg" alt="Six progressive stages of bio-organism colonization simulated across the monolith stone" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="liminal" aria-label="Inspect Triennale XR pavilion render">
-                    <img src="assets/liminal-phantoms/lp-04-gallery-monolith-color.jpg" alt="Liminal Phantoms monolith installation with mixed-reality headset visitors at La Triennale di Milano" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="liminal" aria-label="Inspect ecological succession timeline">
-                    <img src="assets/liminal-phantoms/lp-11-ecology-succession.jpg" alt="Timestamped ecological succession simulation over stone monolith with root diagrams" loading="lazy">
-                  </button>
-                </div>
                 <div class="entry-preview-actions">
                   <button type="button" class="entry-open-btn" data-inspect="liminal">Open Exhibition &amp; Media ↗</button>
                   <a href="https://triennale.org/en/events/north-pole" target="_blank" rel="noopener noreferrer" class="entry-open-btn">Triennale Page ↗</a>
@@ -336,22 +283,8 @@
                   <img src="assets/winter-garden/wg-03-golden-hour.jpg" alt="Backlit pneumatic Winter Garden dome with silhouettes of visitors inside on the Umeå Arts Campus courtyard" loading="lazy">
                 </div>
                 <p class="ring-inline-summary">
-                  <em>Retake/Reuse: The Winter Garden</em> (UmArts Small Visionary Project, Umeå Arts Campus, Dec 2022): full-scale pneumatic winter pavilion between Bildmuseet and Konsthögskolan connected to a live O₂ sensor-to-Grasshopper WebSocket Digital Twin.
+                  <em>Retake/Reuse: The Winter Garden</em> (UmArts, Umeå Arts Campus, Dec 2022): full-scale pneumatic winter pavilion connected to a live O₂ sensor-to-Grasshopper Digital Twin.
                 </p>
-                <div class="ring-inline-strip" aria-label="Winter Garden fabrication, form-finding, sensor hardware, and 3D digital twin telemetry">
-                  <button type="button" class="ring-inline-thumb" data-inspect="terrarium" aria-label="Inspect full-scale polyethylene membrane gore fabrication">
-                    <img src="assets/winter-garden/wg-09-fab-templates.jpg" alt="Studio floor fabrication using numbered full-scale gore templates to cut blue polyethylene film" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="terrarium" aria-label="Inspect animated Kangaroo dynamic relaxation dome inflation">
-                    <img src="assets/winter-garden/wg-07-dynamic-relaxation.gif" alt="Animated Kangaroo dynamic relaxation simulation inflating the circular Winter Garden dome" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="terrarium" aria-label="Inspect illuminated O2 sensor glass cloche prototype">
-                    <img src="assets/winter-garden/wg-04-o2-sensor-cloche.jpg" alt="Illuminated glass-cloche terrarium prototype wired to live O2 sensor hardware inside the dome" loading="lazy">
-                  </button>
-                  <button type="button" class="ring-inline-thumb" data-inspect="terrarium" aria-label="Inspect live O2 concentration driving 3D Rhino model capture">
-                    <img src="assets/winter-garden/wg-o2-3d-twin-poster.jpg" alt="Screen capture showing live O2 concentration values driving real-time point density in the 3D Winter Garden model" loading="lazy">
-                  </button>
-                </div>
                 <div class="entry-preview-actions">
                   <button type="button" class="entry-open-btn" data-inspect="terrarium">Open Exhibition &amp; Archive ↗</button>
                   <a href="https://www.umarts.se/visionary_projects/the-winter-garden/" target="_blank" rel="noopener noreferrer" class="entry-open-btn">UmArts Page ↗</a>
@@ -557,12 +490,8 @@
        ==================================================================== -->
   <footer class="site-footer">
     <div>The Alt Plus · Founded by Tomás Mena</div>
-    <div><a href="index.html">Powered by Tomás Mena ↗</a></div>
+    <div><a href="index.html">Tomás Mena ↗</a></div>
     <div>© 2026 Berlin</div>
-    <div class="site-footer-colophon">
-      <span>COLOPHON: TYPESET IN SYNE, INSTRUMENT SERIF, NEWSREADER &amp; IBM PLEX MONO</span>
-      <span>UPDATED DEC 2026 · STATIC HTML · NO TRACKERS · NO COOKIES</span>
-    </div>
   </footer>
 
   <!-- ====================================================================
@@ -617,7 +546,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261214e"></script>
+  <script src="script.js?v=20261214g"></script>
 </body>
 
 </html>

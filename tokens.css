@@ -1,0 +1,37 @@
+/* ==========================================================================
+   THE ALT+ / TOMÁS MENA — Unified Visual Design System Tokens
+   Typography : IBM Plex Sans (Display & Body) + IBM Plex Mono (Index & Meta)
+   Geometry   : 0px radius · 1px hairline rules · Flat elevation
+   Accent     : Signal Red (#E1251B) across both Light/Technical & Dark/Studio
+   ========================================================================== */
+
+:root {
+  /* Unified Typeface Superfamily (Shared x-height & metrics) */
+  --sys-font-sans: 'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --sys-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Shared Scale */
+  --sys-text-xs: 0.6875rem;   /* 11px — mono indices, tags, nav */
+  --sys-text-sm: 0.875rem;    /* 14px — card summaries, secondary body */
+  --sys-text-base: 1rem;      /* 16px — primary body */
+  --sys-text-lg: 1.1875rem;   /* 19px — card & item titles */
+  --sys-text-xl: clamp(1.5rem, 2.6vw, 2.25rem);   /* section headings */
+  --sys-text-2xl: clamp(2rem, 4vw, 3.375rem);     /* page & hero titles */
+
+  /* Palette Anchors */
+  --sys-signal: #e1251b;
+  --sys-charcoal: #141413;
+  --sys-charcoal-panel: #1c1b19;
+  --sys-paper: #f4f1ea;
+  --sys-paper-panel: #eae5d9;
+  --sys-white: #ffffff;
+  --sys-offwhite: #fafafa;
+  --sys-ink: #111111;
+  --sys-ink-warm: #1a1917;
+
+  /* Structural Geometry & Motion */
+  --sys-radius: 0px;
+  --sys-max-w: 1320px;
+  --sys-pad-x: clamp(20px, 4vw, 48px);
+  --sys-transition: 180ms cubic-bezier(0.2, 0, 0.2, 1);
+}

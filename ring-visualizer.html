@@ -6,19 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>THE ALT+ · Dual-Viewport Acoustic &amp; Ring Artifact Viewer</title>
   <link rel="icon" type="image/svg+xml" href="assets/alt-plus-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="tokens.css?v=20261214g" />
   <!-- Google model-viewer v4.4.0 -->
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
   <style>
     :root {
-      --bg-canvas: #141413;
-      --bg-panel-left: #4d4f52;
-      --bg-panel-right: #141413;
+      --bg-canvas: var(--sys-charcoal, #141413);
+      --bg-panel-left: #262624;
+      --bg-panel-right: var(--sys-charcoal, #141413);
       --hud-bg: rgba(20, 20, 19, 0.94);
       --border-subtle: rgba(244, 241, 234, 0.2);
-      --accent-vermilion: #d9480f;
-      --text-primary: #f4f1ea;
-      --text-secondary: #a8a296;
-      --font-mono: "IBM Plex Mono", "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      --accent-vermilion: var(--sys-signal, #e1251b);
+      --text-primary: var(--sys-paper, #f4f1ea);
+      --text-secondary: #9a9488;
+      --font-mono: var(--sys-font-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace);
     }
 
     * {
